@@ -1,392 +1,379 @@
 [
   {
-    "id": "hackernews-50399933",
+    "id": "hackernews-50493062",
     "source": "hackernews",
-    "title": "Libghostty 1.0",
-    "url": "https://mitchellh.com/writing/libghostty-1-0",
-    "score": 549,
+    "title": "Ggml v1.0.0",
+    "url": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
+    "score": 226,
     "metadata": {
-      "author": "mfiguiere",
-      "commentsCount": 94,
-      "hnUrl": "https://news.ycombinator.com/item?id=50399933"
+      "author": "cobychapple",
+      "commentsCount": 38,
+      "hnUrl": "https://news.ycombinator.com/item?id=50493062"
     },
-    "createdAt": "2026-11-06T23:30:52.000Z"
+    "createdAt": "2026-11-14T02:28:29.000Z"
   },
   {
-    "id": "hackernews-50401740",
+    "id": "hackernews-50493251",
     "source": "hackernews",
-    "title": "A barbarian tribe's mythic origin story is true, ancient DNA reveals",
-    "url": "https://www.science.org/content/article/barbarian-tribe-s-mythic-origin-story-true-ancient-dna-reveals",
-    "score": 70,
+    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+    "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+    "score": 486,
     "metadata": {
-      "author": "benbreen",
-      "commentsCount": 33,
-      "hnUrl": "https://news.ycombinator.com/item?id=50401740"
+      "author": "speckx",
+      "commentsCount": 279,
+      "hnUrl": "https://news.ycombinator.com/item?id=50493251"
     },
-    "createdAt": "2026-11-07T04:54:36.000Z"
+    "createdAt": "2026-11-14T02:52:59.000Z"
   },
   {
-    "id": "hackernews-50397429",
+    "id": "hackernews-50489641",
     "source": "hackernews",
-    "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-    "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-    "score": 450,
+    "title": "FAA issues national ground stop – lifted 4.5 hours later",
+    "url": "https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247",
+    "score": 1519,
     "metadata": {
-      "author": "theanomaly",
-      "commentsCount": 102,
-      "hnUrl": "https://news.ycombinator.com/item?id=50397429"
+      "author": "zulln",
+      "commentsCount": 1160,
+      "hnUrl": "https://news.ycombinator.com/item?id=50489641"
     },
-    "createdAt": "2026-11-06T19:48:51.000Z"
+    "createdAt": "2026-11-13T21:05:53.000Z"
   },
   {
-    "id": "hackernews-50401867",
+    "id": "hackernews-50491423",
     "source": "hackernews",
-    "title": "Asahi Linux Progress Linux 7.3",
-    "url": "https://asahilinux.org/2026/11/progress-report-7-3/",
+    "title": "Terminal borders that don't cost a cell",
+    "url": "https://www.joshka.net/cell-borders/",
+    "score": 225,
+    "metadata": {
+      "author": "vinhnx",
+      "commentsCount": 91,
+      "hnUrl": "https://news.ycombinator.com/item?id=50491423"
+    },
+    "createdAt": "2026-11-13T23:06:40.000Z"
+  },
+  {
+    "id": "hackernews-50491980",
+    "source": "hackernews",
+    "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+    "url": "https://unsloth.ai/docs/models/qwen3.8",
+    "score": 115,
+    "metadata": {
+      "author": "Retro_Dev",
+      "commentsCount": 25,
+      "hnUrl": "https://news.ycombinator.com/item?id=50491980"
+    },
+    "createdAt": "2026-11-14T00:06:04.000Z"
+  },
+  {
+    "id": "hackernews-50491830",
+    "source": "hackernews",
+    "title": "What happened to 3Com?",
+    "url": "https://dfarq.homeip.net/what-happened-to-3com/",
     "score": 127,
     "metadata": {
-      "author": "ackyshake",
-      "commentsCount": 81,
-      "hnUrl": "https://news.ycombinator.com/item?id=50401867"
+      "author": "gvieri",
+      "commentsCount": 64,
+      "hnUrl": "https://news.ycombinator.com/item?id=50491830"
     },
-    "createdAt": "2026-11-07T05:20:18.000Z"
+    "createdAt": "2026-11-13T23:48:59.000Z"
   },
   {
-    "id": "hackernews-50391456",
+    "id": "hackernews-50491545",
     "source": "hackernews",
-    "title": "Tesla to wind down Cybertruck production",
-    "url": "https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817",
-    "score": 984,
+    "title": "Show HN: Live map of U.S. flights during tonight's FAA nationwide ground stop",
+    "url": "https://grounds.top/",
+    "score": 135,
     "metadata": {
-      "author": "PLenz",
-      "commentsCount": 1842,
-      "hnUrl": "https://news.ycombinator.com/item?id=50391456"
-    },
-    "createdAt": "2026-11-06T12:13:51.000Z"
-  },
-  {
-    "id": "hackernews-50402212",
-    "source": "hackernews",
-    "title": "The Components of Agent Memory",
-    "url": "https://www.anthropic.com/research/components-of-agent-memory",
-    "score": 15,
-    "metadata": {
-      "author": "geoffbp",
-      "commentsCount": 4,
-      "hnUrl": "https://news.ycombinator.com/item?id=50402212"
-    },
-    "createdAt": "2026-11-07T06:39:04.000Z"
-  },
-  {
-    "id": "hackernews-50399991",
-    "source": "hackernews",
-    "title": "RealPage rent-pricing case wraps with nearly $360M to renters",
-    "url": "https://www.multifamilydive.com/news/realpage-rent-pricing-case-360m-renters/873553/",
-    "score": 113,
-    "metadata": {
-      "author": "raybb",
-      "commentsCount": 51,
-      "hnUrl": "https://news.ycombinator.com/item?id=50399991"
-    },
-    "createdAt": "2026-11-06T23:37:19.000Z"
-  },
-  {
-    "id": "hackernews-50388001",
-    "source": "hackernews",
-    "title": "US FAA says it will phase out floppy disks from air traffic control by 2028",
-    "url": "https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/",
-    "score": 329,
-    "metadata": {
-      "author": "ChrisArchitect",
-      "commentsCount": 267,
-      "hnUrl": "https://news.ycombinator.com/item?id=50388001"
-    },
-    "createdAt": "2026-11-06T04:00:28.000Z"
-  },
-  {
-    "id": "hackernews-50360810",
-    "source": "hackernews",
-    "title": "Greece has its own Pompeii: Thera buried Akrotiri in ash 17th-16th century BCE",
-    "url": "https://www.smithsonianmag.com/history/greece-has-its-own-pompeii-and-the-ruins-tell-a-captivating-story-of-a-sophisticated-seafaring-bronze-age-society-180989747/",
-    "score": 84,
-    "metadata": {
-      "author": "derbOac",
-      "commentsCount": 4,
-      "hnUrl": "https://news.ycombinator.com/item?id=50360810"
-    },
-    "createdAt": "2026-11-04T02:19:16.000Z"
-  },
-  {
-    "id": "hackernews-50397219",
-    "source": "hackernews",
-    "title": "Firecracker VM Escape: PwnEscape Part 2",
-    "url": "https://pwn.ai/blog/firecracker-escape",
-    "score": 222,
-    "metadata": {
-      "author": "SerCe",
-      "commentsCount": 105,
-      "hnUrl": "https://news.ycombinator.com/item?id=50397219"
-    },
-    "createdAt": "2026-11-06T19:33:38.000Z"
-  },
-  {
-    "id": "hackernews-50352701",
-    "source": "hackernews",
-    "title": "The Flash C Compiler",
-    "url": "https://blog.adafruit.com/2026/10/31/flash-c-compiler/",
-    "score": 36,
-    "metadata": {
-      "author": "AlexeyBrin",
-      "commentsCount": 3,
-      "hnUrl": "https://news.ycombinator.com/item?id=50352701"
-    },
-    "createdAt": "2026-11-03T14:49:42.000Z"
-  },
-  {
-    "id": "hackernews-50395183",
-    "source": "hackernews",
-    "title": "Notes on San Marino",
-    "url": "https://mattlakeman.org/2026/11/05/notes-on-san-marino/",
-    "score": 55,
-    "metadata": {
-      "author": "yorwba",
+      "author": "gvsi",
       "commentsCount": 18,
-      "hnUrl": "https://news.ycombinator.com/item?id=50395183"
+      "hnUrl": "https://news.ycombinator.com/item?id=50491545"
     },
-    "createdAt": "2026-11-06T17:12:05.000Z"
+    "createdAt": "2026-11-13T23:17:39.000Z"
   },
   {
-    "id": "hackernews-50397994",
+    "id": "hackernews-50488470",
     "source": "hackernews",
-    "title": "AI is dramatically accelerating AI research",
-    "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
-    "score": 284,
+    "title": "Found: A protein that drives ageing without unleashing inflammation",
+    "url": "https://www.nature.com/articles/d41586-026-03638-3",
+    "score": 188,
     "metadata": {
-      "author": "yurivish",
-      "commentsCount": 222,
-      "hnUrl": "https://news.ycombinator.com/item?id=50397994"
+      "author": "gumby",
+      "commentsCount": 26,
+      "hnUrl": "https://news.ycombinator.com/item?id=50488470"
     },
-    "createdAt": "2026-11-06T20:27:23.000Z"
+    "createdAt": "2026-11-13T19:25:21.000Z"
   },
   {
-    "id": "hackernews-50394855",
+    "id": "hackernews-50493904",
     "source": "hackernews",
-    "title": "First steps in bare-metal programming using UEFI",
-    "url": "https://kevinboone.me/efitest_index.html",
-    "score": 218,
+    "title": "Monkey Island: all 13 versions side by side",
+    "url": "https://monkeyisland.pages.dev/",
+    "score": 46,
     "metadata": {
-      "author": "LaSombra",
-      "commentsCount": 40,
-      "hnUrl": "https://news.ycombinator.com/item?id=50394855"
+      "author": "maximilianburke",
+      "commentsCount": 4,
+      "hnUrl": "https://news.ycombinator.com/item?id=50493904"
     },
-    "createdAt": "2026-11-06T16:50:29.000Z"
+    "createdAt": "2026-11-14T04:23:30.000Z"
   },
   {
-    "id": "hackernews-50354097",
+    "id": "hackernews-50448432",
     "source": "hackernews",
-    "title": "Can GROUP BY still be optimized after all these years?",
-    "url": "https://pivotlake.io/blog/know-your-limit-faster-top-k-aggregation/",
-    "score": 78,
+    "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+    "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
+    "score": 9,
     "metadata": {
-      "author": "ntur1337",
-      "commentsCount": 10,
-      "hnUrl": "https://news.ycombinator.com/item?id=50354097"
+      "author": "JDevlieghere",
+      "commentsCount": 2,
+      "hnUrl": "https://news.ycombinator.com/item?id=50448432"
     },
-    "createdAt": "2026-11-03T16:30:23.000Z"
+    "createdAt": "2026-11-11T00:48:14.000Z"
   },
   {
-    "id": "hackernews-50369283",
+    "id": "hackernews-50484658",
     "source": "hackernews",
-    "title": "8088 Domination Post-Mortem",
-    "url": "https://trixter.oldskool.org/2014/06/19/8088-domination-post-mortem-part-1/",
-    "score": 4,
+    "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
+    "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+    "score": 271,
     "metadata": {
-      "author": "cosmojg",
-      "commentsCount": 1,
-      "hnUrl": "https://news.ycombinator.com/item?id=50369283"
+      "author": "helloplanets",
+      "commentsCount": 307,
+      "hnUrl": "https://news.ycombinator.com/item?id=50484658"
     },
-    "createdAt": "2026-11-04T18:06:14.000Z"
+    "createdAt": "2026-11-13T15:08:44.000Z"
   },
   {
-    "id": "hackernews-50397099",
+    "id": "hackernews-50490593",
     "source": "hackernews",
-    "title": "GitHub's new Git storage architecture",
-    "url": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
-    "score": 130,
+    "title": "Live airband on all frequencies from KORS. Victoria, CA also ground stopped",
+    "url": "https://orcasairband.com/",
+    "score": 259,
     "metadata": {
-      "author": "DAlperin",
-      "commentsCount": 24,
-      "hnUrl": "https://news.ycombinator.com/item?id=50397099"
-    },
-    "createdAt": "2026-11-06T19:24:21.000Z"
-  },
-  {
-    "id": "hackernews-50373513",
-    "source": "hackernews",
-    "title": "The great butter and cheese fire of 1991",
-    "url": "https://www.wisfarmer.com/story/opinion/columnists/2022/05/11/over-20-m-lbs-commodities-lost-great-butter-fire-1991/9650051002/",
-    "score": 13,
-    "metadata": {
-      "author": "subroutine",
-      "commentsCount": 5,
-      "hnUrl": "https://news.ycombinator.com/item?id=50373513"
-    },
-    "createdAt": "2026-11-05T00:44:16.000Z"
-  },
-  {
-    "id": "hackernews-50392118",
-    "source": "hackernews",
-    "title": "Gemini Omni 1.2 Flash",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-    "score": 325,
-    "metadata": {
-      "author": "thisisauserid",
-      "commentsCount": 227,
-      "hnUrl": "https://news.ycombinator.com/item?id=50392118"
-    },
-    "createdAt": "2026-11-06T13:35:27.000Z"
-  },
-  {
-    "id": "hackernews-50400597",
-    "source": "hackernews",
-    "title": "I toured Unitree's factory. I'm more bullish on the West",
-    "url": "https://josef.cn/blog/unitree",
-    "score": 107,
-    "metadata": {
-      "author": "josefchen",
-      "commentsCount": 69,
-      "hnUrl": "https://news.ycombinator.com/item?id=50400597"
-    },
-    "createdAt": "2026-11-07T01:05:16.000Z"
-  },
-  {
-    "id": "hackernews-50395450",
-    "source": "hackernews",
-    "title": "Devvm.dev: One VM for every project",
-    "url": "https://devvm.dev/",
-    "score": 151,
-    "metadata": {
-      "author": "luispa",
-      "commentsCount": 61,
-      "hnUrl": "https://news.ycombinator.com/item?id=50395450"
-    },
-    "createdAt": "2026-11-06T17:30:22.000Z"
-  },
-  {
-    "id": "hackernews-50397711",
-    "source": "hackernews",
-    "title": "Google has acquired Crusoe's data center site in southeast Wyoming",
-    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
-    "score": 69,
-    "metadata": {
-      "author": "rexbee",
-      "commentsCount": 14,
-      "hnUrl": "https://news.ycombinator.com/item?id=50397711"
-    },
-    "createdAt": "2026-11-06T20:09:14.000Z"
-  },
-  {
-    "id": "hackernews-50397017",
-    "source": "hackernews",
-    "title": "Restaurant Delivery Payment-Skimming Campaign",
-    "url": "https://www.infohawk.com/news/2026-11-05-scamwich-restaurant-skimming",
-    "score": 118,
-    "metadata": {
-      "author": "fiej",
+      "author": "mmaunder",
       "commentsCount": 60,
-      "hnUrl": "https://news.ycombinator.com/item?id=50397017"
+      "hnUrl": "https://news.ycombinator.com/item?id=50490593"
     },
-    "createdAt": "2026-11-06T19:19:27.000Z"
+    "createdAt": "2026-11-13T22:04:24.000Z"
   },
   {
-    "id": "hackernews-50356722",
+    "id": "hackernews-50488325",
     "source": "hackernews",
-    "title": "Panthera: Ampere's CPU Performance Model",
-    "url": "https://github.com/AmpereComputing/panthera",
-    "score": 30,
+    "title": "FM-1 Workbench",
+    "url": "https://open.m-vave.com/fm1-workbench",
+    "score": 230,
     "metadata": {
-      "author": "mshockwave",
-      "commentsCount": 9,
-      "hnUrl": "https://news.ycombinator.com/item?id=50356722"
+      "author": "simonebrunozzi",
+      "commentsCount": 155,
+      "hnUrl": "https://news.ycombinator.com/item?id=50488325"
     },
-    "createdAt": "2026-11-03T19:12:17.000Z"
+    "createdAt": "2026-11-13T19:14:02.000Z"
   },
   {
-    "id": "hackernews-50389570",
+    "id": "hackernews-50487185",
     "source": "hackernews",
-    "title": "Chomsky and the two cultures of statistical learning (2011)",
-    "url": "https://www.norvig.com/chomsky.html",
+    "title": "After 600 experiments, here's what I discovered about JEPA world models",
+    "url": "https://haddyalchaer.com/jepa",
+    "score": 253,
+    "metadata": {
+      "author": "halcdev",
+      "commentsCount": 41,
+      "hnUrl": "https://news.ycombinator.com/item?id=50487185"
+    },
+    "createdAt": "2026-11-13T17:55:28.000Z"
+  },
+  {
+    "id": "hackernews-50444761",
+    "source": "hackernews",
+    "title": "Show HN: I have trained 15 blood glucose forecasting models on my own data",
+    "url": "https://github.com/0xdeadf1sh/T1DMAI",
+    "score": 23,
+    "metadata": {
+      "author": "0xdeadf1sh",
+      "commentsCount": 7,
+      "hnUrl": "https://news.ycombinator.com/item?id=50444761"
+    },
+    "createdAt": "2026-11-10T19:07:53.000Z"
+  },
+  {
+    "id": "hackernews-50491400",
+    "source": "hackernews",
+    "title": "How Not to Build a Music Player",
+    "url": "https://alichraghi.github.io/blog/how-not-to-build-a-music-player/",
+    "score": 96,
+    "metadata": {
+      "author": "vinhnx",
+      "commentsCount": 39,
+      "hnUrl": "https://news.ycombinator.com/item?id=50491400"
+    },
+    "createdAt": "2026-11-13T23:04:30.000Z"
+  },
+  {
+    "id": "hackernews-50488464",
+    "source": "hackernews",
+    "title": "Perplexity Decider v1.3: Training, eval, and use cases",
+    "url": "https://www.perplexity.ai/hub/blog/perplexity-decider",
     "score": 124,
     "metadata": {
-      "author": "andsoitis",
-      "commentsCount": 103,
-      "hnUrl": "https://news.ycombinator.com/item?id=50389570"
+      "author": "gmays",
+      "commentsCount": 22,
+      "hnUrl": "https://news.ycombinator.com/item?id=50488464"
     },
-    "createdAt": "2026-11-06T08:18:36.000Z"
+    "createdAt": "2026-11-13T19:24:47.000Z"
   },
   {
-    "id": "hackernews-50355009",
+    "id": "hackernews-50492860",
     "source": "hackernews",
-    "title": "Show HN: Tmux-restore saves tmux windows and agent sessions across reboots",
-    "url": "https://github.com/andrewboldi/tmux-restore",
-    "score": 30,
+    "title": "Elephants found to be increasingly isolated leading to fractured social networks",
+    "url": "https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks",
+    "score": 125,
     "metadata": {
-      "author": "boldi",
-      "commentsCount": 13,
-      "hnUrl": "https://news.ycombinator.com/item?id=50355009"
+      "author": "gmays",
+      "commentsCount": 22,
+      "hnUrl": "https://news.ycombinator.com/item?id=50492860"
     },
-    "createdAt": "2026-11-03T17:25:21.000Z"
+    "createdAt": "2026-11-14T02:02:42.000Z"
   },
   {
-    "id": "hackernews-50399657",
+    "id": "hackernews-50487228",
     "source": "hackernews",
-    "title": "Sodium-ion batteries approach cost parity with LFP",
-    "url": "https://www.pv-magazine.com/2026/11/06/sodium-ion-batteries-approach-cost-parity-with-lfp-with-70-gwh-covered-by-supply-agreements/",
-    "score": 181,
+    "title": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
+    "url": "https://isometricsf.com/",
+    "score": 204,
     "metadata": {
-      "author": "doener",
-      "commentsCount": 81,
-      "hnUrl": "https://news.ycombinator.com/item?id=50399657"
+      "author": "juscha1",
+      "commentsCount": 69,
+      "hnUrl": "https://news.ycombinator.com/item?id=50487228"
     },
-    "createdAt": "2026-11-06T23:00:46.000Z"
+    "createdAt": "2026-11-13T17:58:37.000Z"
   },
   {
-    "id": "hackernews-50379221",
+    "id": "hackernews-50488835",
     "source": "hackernews",
-    "title": "Show HN: Waymark – A workflow engine that compiles jobs instead of replaying",
-    "url": "https://github.com/piercefreeman/waymark",
-    "score": 63,
+    "title": "Live-migration support in FreeBSD and bhyve coming",
+    "url": "https://gyptazy.com/blog/freebsd-bhyve-live-migration-support-rfc/",
+    "score": 98,
     "metadata": {
-      "author": "icyfox",
-      "commentsCount": 19,
-      "hnUrl": "https://news.ycombinator.com/item?id=50379221"
+      "author": "JohnDohnBohn",
+      "commentsCount": 23,
+      "hnUrl": "https://news.ycombinator.com/item?id=50488835"
     },
-    "createdAt": "2026-11-05T14:06:31.000Z"
+    "createdAt": "2026-11-13T19:58:42.000Z"
   },
   {
-    "id": "hackernews-50388122",
+    "id": "hackernews-50484235",
     "source": "hackernews",
-    "title": "From Linux to Wikipedia: How Volunteers Build the Internet",
-    "url": "https://thereader.mitpress.mit.edu/from-linux-to-wikipedia-how-volunteers-build-the-internet/",
-    "score": 322,
+    "title": "A technical vision for the Haskell ecosystem",
+    "url": "https://discourse.haskell.org/t/a-technical-vision-for-the-haskell-ecosystem/15078",
+    "score": 202,
     "metadata": {
-      "author": "jonbaer",
-      "commentsCount": 124,
-      "hnUrl": "https://news.ycombinator.com/item?id=50388122"
+      "author": "cosmic_quanta",
+      "commentsCount": 112,
+      "hnUrl": "https://news.ycombinator.com/item?id=50484235"
     },
-    "createdAt": "2026-11-06T04:17:49.000Z"
+    "createdAt": "2026-11-13T14:43:12.000Z"
   },
   {
-    "id": "hackernews-50394906",
+    "id": "hackernews-50492315",
     "source": "hackernews",
-    "title": "Anthropic IPO buyers see valuation as low as $1.1T",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-    "score": 274,
+    "title": "Amtrak booking system experiencing major issues amid nationwide FAA ground stop",
+    "url": "https://www.fox5dc.com/news/amtrak-outage-ticket-booking-faa-ground-stop-november-13-2026",
+    "score": 163,
     "metadata": {
-      "author": "dgellow",
-      "commentsCount": 544,
-      "hnUrl": "https://news.ycombinator.com/item?id=50394906"
+      "author": "snow_mac",
+      "commentsCount": 54,
+      "hnUrl": "https://news.ycombinator.com/item?id=50492315"
     },
-    "createdAt": "2026-11-06T16:54:36.000Z"
+    "createdAt": "2026-11-14T00:52:29.000Z"
+  },
+  {
+    "id": "hackernews-50484650",
+    "source": "hackernews",
+    "title": "Minnesota guitarist's \"palmfrets\" invention strikes a new chord",
+    "url": "https://www.echopress.com/business/minnesota-guitarists-invention-strikes-a-new-chord",
+    "score": 169,
+    "metadata": {
+      "author": "bookofjoe",
+      "commentsCount": 95,
+      "hnUrl": "https://news.ycombinator.com/item?id=50484650"
+    },
+    "createdAt": "2026-11-13T15:08:07.000Z"
+  },
+  {
+    "id": "hackernews-50474959",
+    "source": "hackernews",
+    "title": "Reverse engineering my Coway air purifier to ditch the cloud",
+    "url": "https://scottjg.com/posts/2026-11-11-reverse-engineering-my-coway-air-purifier-to-ditch-the-cloud/",
+    "score": 743,
+    "metadata": {
+      "author": "scottjg",
+      "commentsCount": 212,
+      "hnUrl": "https://news.ycombinator.com/item?id=50474959"
+    },
+    "createdAt": "2026-11-12T22:03:09.000Z"
+  },
+  {
+    "id": "hackernews-50462975",
+    "source": "hackernews",
+    "title": "The Other Nefertiti (2015)",
+    "url": "https://alloversky.com/puzzlepieces/the-other-nefertiti",
+    "score": 14,
+    "metadata": {
+      "author": "dmbche",
+      "commentsCount": 1,
+      "hnUrl": "https://news.ycombinator.com/item?id=50462975"
+    },
+    "createdAt": "2026-11-12T04:08:33.000Z"
+  },
+  {
+    "id": "hackernews-50492950",
+    "source": "hackernews",
+    "title": "Security Agencies Worldwide Found to Use Ad-Based Surveillance System",
+    "url": "https://citizenlab.ca/security-agencies-worldwide-found-to-use-ad-based-surveillance-system/",
+    "score": 82,
+    "metadata": {
+      "author": "billybuckwheat",
+      "commentsCount": 9,
+      "hnUrl": "https://news.ycombinator.com/item?id=50492950"
+    },
+    "createdAt": "2026-11-14T02:15:41.000Z"
+  },
+  {
+    "id": "hackernews-50487605",
+    "source": "hackernews",
+    "title": "Ctrl+C, Ctrl+v, Ctrl+cve: Bypassing Android's Clipboard Read Security Measures",
+    "url": "https://toninoble.com/post/ctrlc-ctrlv-ctrlcve",
+    "score": 83,
+    "metadata": {
+      "author": "dethmasque",
+      "commentsCount": 38,
+      "hnUrl": "https://news.ycombinator.com/item?id=50487605"
+    },
+    "createdAt": "2026-11-13T18:23:49.000Z"
+  },
+  {
+    "id": "hackernews-50492098",
+    "source": "hackernews",
+    "title": "Philip Roth and David Remnick getting personal (2001)",
+    "url": "https://salmagundi.skidmore.edu/articles/2001-philip-roth-david-remnick",
+    "score": 14,
+    "metadata": {
+      "author": "Caiero",
+      "commentsCount": 0,
+      "hnUrl": "https://news.ycombinator.com/item?id=50492098"
+    },
+    "createdAt": "2026-11-14T00:21:26.000Z"
+  },
+  {
+    "id": "hackernews-50487864",
+    "source": "hackernews",
+    "title": "$11.4M in Nvidia hardware vanishes during shipment from CA to TX",
+    "url": "https://www.freightwaves.com/news/11-4-million-in-nvidia-hardware-vanishes-during-shipment-from-california-to-texas",
+    "score": 345,
+    "metadata": {
+      "author": "crescit_eundo",
+      "commentsCount": 189,
+      "hnUrl": "https://news.ycombinator.com/item?id=50487864"
+    },
+    "createdAt": "2026-11-13T18:40:44.000Z"
   }
 ]
