@@ -1,5 +1,564 @@
 [
   {
+    "id": "github-we-promise-sure",
+    "source": "github",
+    "title": "we-promise / sure",
+    "url": "https://github.com/we-promise/sure",
+    "score": 16980,
+    "metadata": {
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "starsToday": 2476
+    },
+    "createdAt": "2026-11-21T09:22:06.016Z"
+  },
+  {
+    "id": "github-dream-num-univer",
+    "source": "github",
+    "title": "dream-num / univer",
+    "url": "https://github.com/dream-num/univer",
+    "score": 31001,
+    "metadata": {
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "language": "TypeScript",
+      "starsToday": 7539
+    },
+    "createdAt": "2026-11-21T09:22:06.016Z"
+  },
+  {
+    "id": "github-kajisho5-ffmpeg-skill",
+    "source": "github",
+    "title": "kajisho5 / ffmpeg-skill",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "score": 9030,
+    "metadata": {
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "starsToday": 3268
+    },
+    "createdAt": "2026-11-21T09:22:06.016Z"
+  },
+  {
+    "id": "github-meta-astryx",
+    "source": "github",
+    "title": "meta / astryx",
+    "url": "https://github.com/meta/astryx",
+    "score": 31507,
+    "metadata": {
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "starsToday": 4131
+    },
+    "createdAt": "2026-11-21T09:22:06.015Z"
+  },
+  {
+    "id": "github-pookjw-HermesEnabler",
+    "source": "github",
+    "title": "pookjw / HermesEnabler",
+    "url": "https://github.com/pookjw/HermesEnabler",
+    "score": 2322,
+    "metadata": {
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "language": "Objective-C",
+      "starsToday": 582
+    },
+    "createdAt": "2026-11-21T09:22:06.015Z"
+  },
+  {
+    "id": "github-ChromeDevTools-chrome-devtools-mcp",
+    "source": "github",
+    "title": "ChromeDevTools / chrome-devtools-mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "score": 58591,
+    "metadata": {
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "starsToday": 3306
+    },
+    "createdAt": "2026-11-21T09:22:06.014Z"
+  },
+  {
+    "id": "github-tradermonty-claude-trading-skills",
+    "source": "github",
+    "title": "tradermonty / claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills",
+    "score": 7500,
+    "metadata": {
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "starsToday": 3471
+    },
+    "createdAt": "2026-11-21T09:22:06.014Z"
+  },
+  {
+    "id": "github-ag-ui-protocol-ag-ui",
+    "source": "github",
+    "title": "ag-ui-protocol / ag-ui",
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "score": 20871,
+    "metadata": {
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "starsToday": 3621
+    },
+    "createdAt": "2026-11-21T09:22:06.014Z"
+  },
+  {
+    "id": "github-alibaba-open-code-review",
+    "source": "github",
+    "title": "alibaba / open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "score": 54904,
+    "metadata": {
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "starsToday": 4457
+    },
+    "createdAt": "2026-11-21T09:22:06.013Z"
+  },
+  {
+    "id": "github-mvanhorn-last30days-skill",
+    "source": "github",
+    "title": "mvanhorn / last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "score": 71638,
+    "metadata": {
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "starsToday": 3788
+    },
+    "createdAt": "2026-11-21T09:22:06.013Z"
+  },
+  {
+    "id": "github-GoogleChrome-modern-web-guidance-src",
+    "source": "github",
+    "title": "GoogleChrome / modern-web-guidance-src",
+    "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+    "score": 9634,
+    "metadata": {
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "starsToday": 5224
+    },
+    "createdAt": "2026-11-21T09:22:06.013Z"
+  },
+  {
+    "id": "github-google-labs-code-stitch-skills",
+    "source": "github",
+    "title": "google-labs-code / stitch-skills",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "score": 11165,
+    "metadata": {
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "starsToday": 2152
+    },
+    "createdAt": "2026-11-21T09:22:06.012Z"
+  },
+  {
+    "id": "github-backnotprop-plannotator",
+    "source": "github",
+    "title": "backnotprop / plannotator",
+    "url": "https://github.com/backnotprop/plannotator",
+    "score": 13993,
+    "metadata": {
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "starsToday": 3555
+    },
+    "createdAt": "2026-11-21T09:22:06.012Z"
+  },
+  {
+    "id": "hackernews-50586648",
+    "source": "hackernews",
+    "title": "Surprisingly Adorable Insect Portraits",
+    "url": "https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/",
+    "score": 29,
+    "metadata": {
+      "author": "NordStreamYacht",
+      "commentsCount": 7,
+      "hnUrl": "https://news.ycombinator.com/item?id=50586648"
+    },
+    "createdAt": "2026-11-21T06:44:14.000Z"
+  },
+  {
+    "id": "hackernews-50586292",
+    "source": "hackernews",
+    "title": "ClawDOS – An AI coding agent for DOS",
+    "url": "http://ricapar.net/ClawDOS/",
+    "score": 56,
+    "metadata": {
+      "author": "Ricapar",
+      "commentsCount": 15,
+      "hnUrl": "https://news.ycombinator.com/item?id=50586292"
+    },
+    "createdAt": "2026-11-21T05:38:01.000Z"
+  },
+  {
+    "id": "hackernews-50585593",
+    "source": "hackernews",
+    "title": "Backblaze Notice at Collection and Privacy Policy",
+    "url": "https://www.backblaze.com/company/policy/privacy",
+    "score": 185,
+    "metadata": {
+      "author": "meysamazad",
+      "commentsCount": 56,
+      "hnUrl": "https://news.ycombinator.com/item?id=50585593"
+    },
+    "createdAt": "2026-11-21T03:23:16.000Z"
+  },
+  {
+    "id": "hackernews-50585376",
+    "source": "hackernews",
+    "title": "Clojure will affect the way you think about programming (2017)",
+    "url": "https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/",
+    "score": 79,
+    "metadata": {
+      "author": "sammatilda",
+      "commentsCount": 29,
+      "hnUrl": "https://news.ycombinator.com/item?id=50585376"
+    },
+    "createdAt": "2026-11-21T02:40:39.000Z"
+  },
+  {
+    "id": "hackernews-50584082",
+    "source": "hackernews",
+    "title": "Catching Crumbs from the Table [pdf]",
+    "url": "https://gwern.net/doc/fiction/science-fiction/2000-chiang.pdf",
+    "score": 5,
+    "metadata": {
+      "author": "gchamonlive",
+      "commentsCount": 1,
+      "hnUrl": "https://news.ycombinator.com/item?id=50584082"
+    },
+    "createdAt": "2026-11-20T23:52:54.000Z"
+  },
+  {
+    "id": "hackernews-50583856",
+    "source": "hackernews",
+    "title": "Serious cyberattack thought backed by wealthy operators",
+    "url": "https://www.ruv.is/english/2026-11-20-serious-cyberattack-thought-backed-by-wealthy-operators-493411",
+    "score": 78,
+    "metadata": {
+      "author": "Bender",
+      "commentsCount": 41,
+      "hnUrl": "https://news.ycombinator.com/item?id=50583856"
+    },
+    "createdAt": "2026-11-20T23:29:30.000Z"
+  },
+  {
+    "id": "hackernews-50583768",
+    "source": "hackernews",
+    "title": "Sir Brian May adds new dimension to Hera asteroid",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/sir-brian-may-adds-new-dimension-to-hera-asteroid",
+    "score": 100,
+    "metadata": {
+      "author": "mooreds",
+      "commentsCount": 21,
+      "hnUrl": "https://news.ycombinator.com/item?id=50583768"
+    },
+    "createdAt": "2026-11-20T23:19:44.000Z"
+  },
+  {
+    "id": "hackernews-50583761",
+    "source": "hackernews",
+    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+    "url": "https://news.ycombinator.com/item?id=50583761",
+    "score": 156,
+    "metadata": {
+      "author": "LetThingsBeDiff",
+      "commentsCount": 136,
+      "hnUrl": "https://news.ycombinator.com/item?id=50583761"
+    },
+    "createdAt": "2026-11-20T23:18:32.000Z"
+  },
+  {
+    "id": "hackernews-50583274",
+    "source": "hackernews",
+    "title": "NINLIVE: The Nine Inch Nails live archive",
+    "url": "https://ninlive.com/",
+    "score": 250,
+    "metadata": {
+      "author": "CharlesW",
+      "commentsCount": 64,
+      "hnUrl": "https://news.ycombinator.com/item?id=50583274"
+    },
+    "createdAt": "2026-11-20T22:30:47.000Z"
+  },
+  {
+    "id": "hackernews-50581260",
+    "source": "hackernews",
+    "title": "Inkling 2 Mini",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+    "score": 958,
+    "metadata": {
+      "author": "jasondavies",
+      "commentsCount": 177,
+      "hnUrl": "https://news.ycombinator.com/item?id=50581260"
+    },
+    "createdAt": "2026-11-20T20:12:19.000Z"
+  },
+  {
+    "id": "hackernews-50581110",
+    "source": "hackernews",
+    "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
+    "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
+    "score": 205,
+    "metadata": {
+      "author": "facundo_olano",
+      "commentsCount": 57,
+      "hnUrl": "https://news.ycombinator.com/item?id=50581110"
+    },
+    "createdAt": "2026-11-20T20:03:59.000Z"
+  },
+  {
+    "id": "hackernews-50581084",
+    "source": "hackernews",
+    "title": "The stochastic parrots have apparently proved the Riemann Hypothesis",
+    "url": "https://scottaaronson.blog/?p=10344",
+    "score": 282,
+    "metadata": {
+      "author": "stratos123",
+      "commentsCount": 249,
+      "hnUrl": "https://news.ycombinator.com/item?id=50581084"
+    },
+    "createdAt": "2026-11-20T20:03:07.000Z"
+  },
+  {
+    "id": "hackernews-50580536",
+    "source": "hackernews",
+    "title": "Winedroid – run Android apps without Android (WASM demo)",
+    "url": "https://winedroid.soham.sh/demo/",
+    "score": 134,
+    "metadata": {
+      "author": "sohzm",
+      "commentsCount": 42,
+      "hnUrl": "https://news.ycombinator.com/item?id=50580536"
+    },
+    "createdAt": "2026-11-20T19:30:16.000Z"
+  },
+  {
+    "id": "hackernews-50579568",
+    "source": "hackernews",
+    "title": "Hurried Announcement: Alessandro Masullo GRH",
+    "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+    "score": 2011,
+    "metadata": {
+      "author": "jasondavies",
+      "commentsCount": 928,
+      "hnUrl": "https://news.ycombinator.com/item?id=50579568"
+    },
+    "createdAt": "2026-11-20T18:33:14.000Z"
+  },
+  {
+    "id": "hackernews-50579331",
+    "source": "hackernews",
+    "title": "We promoted developers into architects without informing them",
+    "url": "https://manidoraisamy.com/developer-to-architect.html",
+    "score": 419,
+    "metadata": {
+      "author": "QueensGambit",
+      "commentsCount": 233,
+      "hnUrl": "https://news.ycombinator.com/item?id=50579331"
+    },
+    "createdAt": "2026-11-20T18:17:51.000Z"
+  },
+  {
+    "id": "hackernews-50579297",
+    "source": "hackernews",
+    "title": "Vibecoding an inference chip",
+    "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
+    "score": 143,
+    "metadata": {
+      "author": "ankitvgupta",
+      "commentsCount": 61,
+      "hnUrl": "https://news.ycombinator.com/item?id=50579297"
+    },
+    "createdAt": "2026-11-20T18:15:16.000Z"
+  },
+  {
+    "id": "hackernews-50578358",
+    "source": "hackernews",
+    "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
+    "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+    "score": 438,
+    "metadata": {
+      "author": "archon1410",
+      "commentsCount": 181,
+      "hnUrl": "https://news.ycombinator.com/item?id=50578358"
+    },
+    "createdAt": "2026-11-20T17:21:36.000Z"
+  },
+  {
+    "id": "hackernews-50577265",
+    "source": "hackernews",
+    "title": "Language Models Can Rewrite Their Own Weights",
+    "url": "https://arxiv.org/abs/2611.21885",
+    "score": 405,
+    "metadata": {
+      "author": "lwhsiao",
+      "commentsCount": 118,
+      "hnUrl": "https://news.ycombinator.com/item?id=50577265"
+    },
+    "createdAt": "2026-11-20T16:29:06.000Z"
+  },
+  {
+    "id": "hackernews-50576232",
+    "source": "hackernews",
+    "title": "Finite-time blow-up for the Navier–Stokes equations",
+    "url": "https://github.com/tristanbuckmaster/navier-stokes/",
+    "score": 282,
+    "metadata": {
+      "author": "trotro",
+      "commentsCount": 88,
+      "hnUrl": "https://news.ycombinator.com/item?id=50576232"
+    },
+    "createdAt": "2026-11-20T15:34:31.000Z"
+  },
+  {
+    "id": "hackernews-50576012",
+    "source": "hackernews",
+    "title": "Slopstrap – Make your site look hastily vibecoded",
+    "url": "https://slopstrap.mikelacher.com/",
+    "score": 239,
+    "metadata": {
+      "author": "mlacher",
+      "commentsCount": 42,
+      "hnUrl": "https://news.ycombinator.com/item?id=50576012"
+    },
+    "createdAt": "2026-11-20T15:24:11.000Z"
+  },
+  {
+    "id": "hackernews-50574968",
+    "source": "hackernews",
+    "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+    "url": "https://alpo.ge/remark.pdf",
+    "score": 2610,
+    "metadata": {
+      "author": "iamronaldo",
+      "commentsCount": 1793,
+      "hnUrl": "https://news.ycombinator.com/item?id=50574968"
+    },
+    "createdAt": "2026-11-20T14:16:21.000Z"
+  },
+  {
+    "id": "hackernews-50574383",
+    "source": "hackernews",
+    "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+    "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+    "score": 296,
+    "metadata": {
+      "author": "cdrnsf",
+      "commentsCount": 566,
+      "hnUrl": "https://news.ycombinator.com/item?id=50574383"
+    },
+    "createdAt": "2026-11-20T13:29:59.000Z"
+  },
+  {
+    "id": "hackernews-50559116",
+    "source": "hackernews",
+    "title": "Worlds largest beaver dam in Northern Alberta",
+    "url": "https://substack.com/@canadianreturnee/note/c-319574497",
+    "score": 19,
+    "metadata": {
+      "author": "bookofjoe",
+      "commentsCount": 6,
+      "hnUrl": "https://news.ycombinator.com/item?id=50559116"
+    },
+    "createdAt": "2026-11-19T12:14:27.000Z"
+  },
+  {
+    "id": "hackernews-50556482",
+    "source": "hackernews",
+    "title": "Fewer slides, more dragons",
+    "url": "https://www.breakingchange.blog/p/fewer-slides-more-dragons",
+    "score": 23,
+    "metadata": {
+      "author": "firloop",
+      "commentsCount": 7,
+      "hnUrl": "https://news.ycombinator.com/item?id=50556482"
+    },
+    "createdAt": "2026-11-19T05:46:36.000Z"
+  },
+  {
+    "id": "hackernews-50543887",
+    "source": "hackernews",
+    "title": "Microsoft's SideWinder Strategic Commander was a failed attempt",
+    "url": "https://www.rockpapershotgun.com/microsofts-sidewinder-strategic-commander-was-a-failed-attempt-to-reimagine-rts-controls-23-years-later-why-are-some-players-still-using-it",
+    "score": 5,
+    "metadata": {
+      "author": "Tomte",
+      "commentsCount": 2,
+      "hnUrl": "https://news.ycombinator.com/item?id=50543887"
+    },
+    "createdAt": "2026-11-18T09:18:11.000Z"
+  },
+  {
+    "id": "hackernews-50541568",
+    "source": "hackernews",
+    "title": "Show HN: Tinnitus frequency finder and audio notch tool",
+    "url": "https://trynotched.com/find",
+    "score": 170,
+    "metadata": {
+      "author": "brianrhea",
+      "commentsCount": 113,
+      "hnUrl": "https://news.ycombinator.com/item?id=50541568"
+    },
+    "createdAt": "2026-11-18T03:40:01.000Z"
+  },
+  {
+    "id": "hackernews-50540342",
+    "source": "hackernews",
+    "title": "3-legged Persian leopard's 150-mile journey highlights Caucasus border hazards",
+    "url": "https://news.mongabay.com/short-article/2026/11/three-legged-persian-leopards-150-mile-journey-highlights-caucasus-border-hazards/",
+    "score": 18,
+    "metadata": {
+      "author": "rguiscard",
+      "commentsCount": 3,
+      "hnUrl": "https://news.ycombinator.com/item?id=50540342"
+    },
+    "createdAt": "2026-11-18T00:39:18.000Z"
+  },
+  {
+    "id": "hackernews-50534387",
+    "source": "hackernews",
+    "title": "Valkey kills the skiplist, cuts sorted set overhead by up to 43%",
+    "url": "https://valkey.io/blog/from-skiplist-to-b+tree/",
+    "score": 125,
+    "metadata": {
+      "author": "reconditerose",
+      "commentsCount": 46,
+      "hnUrl": "https://news.ycombinator.com/item?id=50534387"
+    },
+    "createdAt": "2026-11-17T16:58:30.000Z"
+  },
+  {
+    "id": "hackernews-50521550",
+    "source": "hackernews",
+    "title": "I can’t believe it’s 1",
+    "url": "https://aperiodical.com/2026/11/i-cant-believe-its-1/",
+    "score": 66,
+    "metadata": {
+      "author": "ColinWright",
+      "commentsCount": 65,
+      "hnUrl": "https://news.ycombinator.com/item?id=50521550"
+    },
+    "createdAt": "2026-11-16T19:07:13.000Z"
+  },
+  {
+    "id": "hackernews-50495392",
+    "source": "hackernews",
+    "title": "Why the Airbus A321XLR often gets stuck climbing for first few hours of flight",
+    "url": "https://simpleflying.com/airbus-a321xlr-often-stuck-climbing-1st-few-hours-flight/",
+    "score": 114,
+    "metadata": {
+      "author": "edward",
+      "commentsCount": 78,
+      "hnUrl": "https://news.ycombinator.com/item?id=50495392"
+    },
+    "createdAt": "2026-11-14T09:13:24.000Z"
+  },
+  {
     "id": "github-anthropics-claude-quickstarts",
     "source": "github",
     "title": "anthropics / claude-quickstarts",
@@ -3783,19 +4342,6 @@
     "createdAt": "2026-09-26T07:14:49.758Z"
   },
   {
-    "id": "github-alibaba-open-code-review",
-    "source": "github",
-    "title": "alibaba / open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "score": 41427,
-    "metadata": {
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "starsToday": 5030
-    },
-    "createdAt": "2026-09-26T07:14:49.757Z"
-  },
-  {
     "id": "github-anthropics-claude-code",
     "source": "github",
     "title": "anthropics / claude-code",
@@ -4730,19 +5276,6 @@
       "starsToday": 4509
     },
     "createdAt": "2026-09-12T06:59:10.258Z"
-  },
-  {
-    "id": "github-ChromeDevTools-chrome-devtools-mcp",
-    "source": "github",
-    "title": "ChromeDevTools / chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "score": 51704,
-    "metadata": {
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "starsToday": 804
-    },
-    "createdAt": "2026-09-12T06:59:10.257Z"
   },
   {
     "id": "github-NousResearch-hermes-agent",
@@ -9137,19 +9670,6 @@
       "starsToday": 5616
     },
     "createdAt": "2026-07-18T04:51:13.768Z"
-  },
-  {
-    "id": "github-google-labs-code-stitch-skills",
-    "source": "github",
-    "title": "google-labs-code / stitch-skills",
-    "url": "https://github.com/google-labs-code/stitch-skills",
-    "score": 7628,
-    "metadata": {
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "starsToday": 1076
-    },
-    "createdAt": "2026-07-18T04:51:13.767Z"
   },
   {
     "id": "github-abseil-abseil-cpp",
@@ -14168,19 +14688,6 @@
       "starsToday": 211
     },
     "createdAt": "2026-06-11T03:13:24.703Z"
-  },
-  {
-    "id": "github-mvanhorn-last30days-skill",
-    "source": "github",
-    "title": "mvanhorn / last30days-skill",
-    "url": "https://github.com/mvanhorn/last30days-skill",
-    "score": 39188,
-    "metadata": {
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "language": "Python",
-      "starsToday": 2535
-    },
-    "createdAt": "2026-06-11T03:13:24.700Z"
   },
   {
     "id": "hackernews-48484711",
