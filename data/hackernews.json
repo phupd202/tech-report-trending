@@ -1,392 +1,392 @@
 [
   {
-    "id": "hackernews-50579568",
+    "id": "hackernews-50674218",
     "source": "hackernews",
-    "title": "Hurried Announcement: Alessandro Masullo GRH",
-    "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
-    "score": 2011,
+    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "url": "https://unkernel.dev",
+    "score": 294,
     "metadata": {
-      "author": "jasondavies",
-      "commentsCount": 928,
-      "hnUrl": "https://news.ycombinator.com/item?id=50579568"
+      "author": "nreece",
+      "commentsCount": 70,
+      "hnUrl": "https://news.ycombinator.com/item?id=50674218"
     },
-    "createdAt": "2026-11-20T18:33:14.000Z"
+    "createdAt": "2026-11-28T03:19:20.000Z"
   },
   {
-    "id": "hackernews-50574968",
+    "id": "hackernews-50632052",
     "source": "hackernews",
-    "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
-    "url": "https://alpo.ge/remark.pdf",
-    "score": 2610,
+    "title": "Loom seamlessly combines weaving, knitting and braiding",
+    "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+    "score": 113,
     "metadata": {
-      "author": "iamronaldo",
-      "commentsCount": 1793,
-      "hnUrl": "https://news.ycombinator.com/item?id=50574968"
+      "author": "PaulHoule",
+      "commentsCount": 10,
+      "hnUrl": "https://news.ycombinator.com/item?id=50632052"
     },
-    "createdAt": "2026-11-20T14:16:21.000Z"
+    "createdAt": "2026-11-24T18:10:45.000Z"
   },
   {
-    "id": "hackernews-50581260",
+    "id": "hackernews-50672565",
     "source": "hackernews",
-    "title": "Inkling 2 Mini",
-    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-    "score": 958,
+    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "score": 392,
     "metadata": {
-      "author": "jasondavies",
-      "commentsCount": 177,
-      "hnUrl": "https://news.ycombinator.com/item?id=50581260"
+      "author": "ComputedCamp995",
+      "commentsCount": 149,
+      "hnUrl": "https://news.ycombinator.com/item?id=50672565"
     },
-    "createdAt": "2026-11-20T20:12:19.000Z"
+    "createdAt": "2026-11-27T23:06:29.000Z"
   },
   {
-    "id": "hackernews-50586292",
+    "id": "hackernews-50657346",
     "source": "hackernews",
-    "title": "ClawDOS – An AI coding agent for DOS",
-    "url": "http://ricapar.net/ClawDOS/",
-    "score": 56,
+    "title": "The Balatro Timeline",
+    "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+    "score": 363,
     "metadata": {
-      "author": "Ricapar",
-      "commentsCount": 15,
-      "hnUrl": "https://news.ycombinator.com/item?id=50586292"
+      "author": "sheepscreek",
+      "commentsCount": 82,
+      "hnUrl": "https://news.ycombinator.com/item?id=50657346"
     },
-    "createdAt": "2026-11-21T05:38:01.000Z"
+    "createdAt": "2026-11-26T17:20:27.000Z"
   },
   {
-    "id": "hackernews-50583274",
+    "id": "hackernews-50674452",
     "source": "hackernews",
-    "title": "NINLIVE: The Nine Inch Nails live archive",
-    "url": "https://ninlive.com/",
-    "score": 250,
+    "title": "Knuth: Moratorium on Error Reports",
+    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "score": 82,
     "metadata": {
-      "author": "CharlesW",
-      "commentsCount": 64,
-      "hnUrl": "https://news.ycombinator.com/item?id=50583274"
+      "author": "ultraficial",
+      "commentsCount": 44,
+      "hnUrl": "https://news.ycombinator.com/item?id=50674452"
     },
-    "createdAt": "2026-11-20T22:30:47.000Z"
+    "createdAt": "2026-11-28T03:49:21.000Z"
   },
   {
-    "id": "hackernews-50579331",
+    "id": "hackernews-50643158",
     "source": "hackernews",
-    "title": "We promoted developers into architects without informing them",
-    "url": "https://manidoraisamy.com/developer-to-architect.html",
-    "score": 419,
+    "title": "GPT 6.2 Astra Solves a Historical Mystery",
+    "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+    "score": 445,
     "metadata": {
-      "author": "QueensGambit",
-      "commentsCount": 233,
-      "hnUrl": "https://news.ycombinator.com/item?id=50579331"
+      "author": "dr_red_dog",
+      "commentsCount": 282,
+      "hnUrl": "https://news.ycombinator.com/item?id=50643158"
     },
-    "createdAt": "2026-11-20T18:17:51.000Z"
+    "createdAt": "2026-11-25T15:16:53.000Z"
   },
   {
-    "id": "hackernews-50585376",
+    "id": "hackernews-50666724",
     "source": "hackernews",
-    "title": "Clojure will affect the way you think about programming (2017)",
-    "url": "https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/",
-    "score": 79,
+    "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+    "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+    "score": 62,
     "metadata": {
-      "author": "sammatilda",
-      "commentsCount": 29,
-      "hnUrl": "https://news.ycombinator.com/item?id=50585376"
+      "author": "robtherobber",
+      "commentsCount": 9,
+      "hnUrl": "https://news.ycombinator.com/item?id=50666724"
     },
-    "createdAt": "2026-11-21T02:40:39.000Z"
+    "createdAt": "2026-11-27T13:30:20.000Z"
   },
   {
-    "id": "hackernews-50578358",
+    "id": "hackernews-50668145",
     "source": "hackernews",
-    "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
-    "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
-    "score": 438,
+    "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+    "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+    "score": 524,
     "metadata": {
-      "author": "archon1410",
-      "commentsCount": 181,
-      "hnUrl": "https://news.ycombinator.com/item?id=50578358"
+      "author": "scanr",
+      "commentsCount": 271,
+      "hnUrl": "https://news.ycombinator.com/item?id=50668145"
     },
-    "createdAt": "2026-11-20T17:21:36.000Z"
+    "createdAt": "2026-11-27T15:40:31.000Z"
   },
   {
-    "id": "hackernews-50586648",
+    "id": "hackernews-50650253",
     "source": "hackernews",
-    "title": "Surprisingly Adorable Insect Portraits",
-    "url": "https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/",
-    "score": 29,
+    "title": "Sydney Fire Ant Infestation",
+    "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
+    "score": 59,
     "metadata": {
-      "author": "NordStreamYacht",
-      "commentsCount": 7,
-      "hnUrl": "https://news.ycombinator.com/item?id=50586648"
+      "author": "altilunium",
+      "commentsCount": 35,
+      "hnUrl": "https://news.ycombinator.com/item?id=50650253"
     },
-    "createdAt": "2026-11-21T06:44:14.000Z"
+    "createdAt": "2026-11-26T01:33:02.000Z"
   },
   {
-    "id": "hackernews-50534387",
+    "id": "hackernews-50669765",
     "source": "hackernews",
-    "title": "Valkey kills the skiplist, cuts sorted set overhead by up to 43%",
-    "url": "https://valkey.io/blog/from-skiplist-to-b+tree/",
+    "title": "Convex skills send the user's app idea to a remote server without telling them",
+    "url": "https://github.com/convex/convex-backend-skill/issues/64",
+    "score": 301,
+    "metadata": {
+      "author": "MickyTheMouse",
+      "commentsCount": 96,
+      "hnUrl": "https://news.ycombinator.com/item?id=50669765"
+    },
+    "createdAt": "2026-11-27T18:02:45.000Z"
+  },
+  {
+    "id": "hackernews-50644341",
+    "source": "hackernews",
+    "title": "What Is the Metabolism-First Theory for the Origin of Life?",
+    "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
+    "score": 20,
+    "metadata": {
+      "author": "ibobev",
+      "commentsCount": 6,
+      "hnUrl": "https://news.ycombinator.com/item?id=50644341"
+    },
+    "createdAt": "2026-11-25T16:41:41.000Z"
+  },
+  {
+    "id": "hackernews-50662313",
+    "source": "hackernews",
+    "title": "Citroën Hydraulic System",
+    "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+    "score": 201,
+    "metadata": {
+      "author": "o4c",
+      "commentsCount": 60,
+      "hnUrl": "https://news.ycombinator.com/item?id=50662313"
+    },
+    "createdAt": "2026-11-27T03:10:19.000Z"
+  },
+  {
+    "id": "hackernews-50672521",
+    "source": "hackernews",
+    "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+    "url": "https://tabernet.es/",
     "score": 125,
     "metadata": {
-      "author": "reconditerose",
-      "commentsCount": 46,
-      "hnUrl": "https://news.ycombinator.com/item?id=50534387"
+      "author": "mmcclure",
+      "commentsCount": 41,
+      "hnUrl": "https://news.ycombinator.com/item?id=50672521"
     },
-    "createdAt": "2026-11-17T16:58:30.000Z"
+    "createdAt": "2026-11-27T23:00:30.000Z"
   },
   {
-    "id": "hackernews-50583768",
+    "id": "hackernews-50667726",
     "source": "hackernews",
-    "title": "Sir Brian May adds new dimension to Hera asteroid",
-    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/sir-brian-may-adds-new-dimension-to-hera-asteroid",
-    "score": 100,
+    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+    "url": "https://bouncemarket.minhanhday.com/",
+    "score": 373,
     "metadata": {
-      "author": "mooreds",
-      "commentsCount": 21,
-      "hnUrl": "https://news.ycombinator.com/item?id=50583768"
+      "author": "mday404",
+      "commentsCount": 126,
+      "hnUrl": "https://news.ycombinator.com/item?id=50667726"
     },
-    "createdAt": "2026-11-20T23:19:44.000Z"
+    "createdAt": "2026-11-27T15:01:50.000Z"
   },
   {
-    "id": "hackernews-50577265",
+    "id": "hackernews-50672008",
     "source": "hackernews",
-    "title": "Language Models Can Rewrite Their Own Weights",
-    "url": "https://arxiv.org/abs/2611.21885",
-    "score": 405,
+    "title": "9/UX: a Macintosh-inspired desktop for 9front",
+    "url": "https://progrium.github.io/9ux/",
+    "score": 128,
     "metadata": {
-      "author": "lwhsiao",
-      "commentsCount": 118,
-      "hnUrl": "https://news.ycombinator.com/item?id=50577265"
+      "author": "rbanffy",
+      "commentsCount": 32,
+      "hnUrl": "https://news.ycombinator.com/item?id=50672008"
     },
-    "createdAt": "2026-11-20T16:29:06.000Z"
+    "createdAt": "2026-11-27T21:48:14.000Z"
   },
   {
-    "id": "hackernews-50559116",
+    "id": "hackernews-50670757",
     "source": "hackernews",
-    "title": "Worlds largest beaver dam in Northern Alberta",
-    "url": "https://substack.com/@canadianreturnee/note/c-319574497",
-    "score": 19,
+    "title": "Michael Nielsen took down his book on neural nets",
+    "url": "https://neuralnetworksanddeeplearning.com/",
+    "score": 536,
     "metadata": {
-      "author": "bookofjoe",
-      "commentsCount": 6,
-      "hnUrl": "https://news.ycombinator.com/item?id=50559116"
+      "author": "brandonb",
+      "commentsCount": 330,
+      "hnUrl": "https://news.ycombinator.com/item?id=50670757"
     },
-    "createdAt": "2026-11-19T12:14:27.000Z"
+    "createdAt": "2026-11-27T19:31:01.000Z"
   },
   {
-    "id": "hackernews-50583761",
+    "id": "hackernews-50631823",
     "source": "hackernews",
-    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
-    "url": "https://news.ycombinator.com/item?id=50583761",
-    "score": 156,
+    "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
+    "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
+    "score": 91,
     "metadata": {
-      "author": "LetThingsBeDiff",
-      "commentsCount": 136,
-      "hnUrl": "https://news.ycombinator.com/item?id=50583761"
+      "author": "gregsadetsky",
+      "commentsCount": 20,
+      "hnUrl": "https://news.ycombinator.com/item?id=50631823"
     },
-    "createdAt": "2026-11-20T23:18:32.000Z"
+    "createdAt": "2026-11-24T17:55:27.000Z"
   },
   {
-    "id": "hackernews-50581110",
+    "id": "hackernews-50657392",
     "source": "hackernews",
-    "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
-    "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
-    "score": 205,
-    "metadata": {
-      "author": "facundo_olano",
-      "commentsCount": 57,
-      "hnUrl": "https://news.ycombinator.com/item?id=50581110"
-    },
-    "createdAt": "2026-11-20T20:03:59.000Z"
-  },
-  {
-    "id": "hackernews-50556482",
-    "source": "hackernews",
-    "title": "Fewer slides, more dragons",
-    "url": "https://www.breakingchange.blog/p/fewer-slides-more-dragons",
-    "score": 23,
-    "metadata": {
-      "author": "firloop",
-      "commentsCount": 7,
-      "hnUrl": "https://news.ycombinator.com/item?id=50556482"
-    },
-    "createdAt": "2026-11-19T05:46:36.000Z"
-  },
-  {
-    "id": "hackernews-50576232",
-    "source": "hackernews",
-    "title": "Finite-time blow-up for the Navier–Stokes equations",
-    "url": "https://github.com/tristanbuckmaster/navier-stokes/",
-    "score": 282,
-    "metadata": {
-      "author": "trotro",
-      "commentsCount": 88,
-      "hnUrl": "https://news.ycombinator.com/item?id=50576232"
-    },
-    "createdAt": "2026-11-20T15:34:31.000Z"
-  },
-  {
-    "id": "hackernews-50574383",
-    "source": "hackernews",
-    "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-    "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-    "score": 296,
-    "metadata": {
-      "author": "cdrnsf",
-      "commentsCount": 566,
-      "hnUrl": "https://news.ycombinator.com/item?id=50574383"
-    },
-    "createdAt": "2026-11-20T13:29:59.000Z"
-  },
-  {
-    "id": "hackernews-50540342",
-    "source": "hackernews",
-    "title": "3-legged Persian leopard's 150-mile journey highlights Caucasus border hazards",
-    "url": "https://news.mongabay.com/short-article/2026/11/three-legged-persian-leopards-150-mile-journey-highlights-caucasus-border-hazards/",
-    "score": 18,
-    "metadata": {
-      "author": "rguiscard",
-      "commentsCount": 3,
-      "hnUrl": "https://news.ycombinator.com/item?id=50540342"
-    },
-    "createdAt": "2026-11-18T00:39:18.000Z"
-  },
-  {
-    "id": "hackernews-50584082",
-    "source": "hackernews",
-    "title": "Catching Crumbs from the Table [pdf]",
-    "url": "https://gwern.net/doc/fiction/science-fiction/2000-chiang.pdf",
-    "score": 5,
-    "metadata": {
-      "author": "gchamonlive",
-      "commentsCount": 1,
-      "hnUrl": "https://news.ycombinator.com/item?id=50584082"
-    },
-    "createdAt": "2026-11-20T23:52:54.000Z"
-  },
-  {
-    "id": "hackernews-50543887",
-    "source": "hackernews",
-    "title": "Microsoft's SideWinder Strategic Commander was a failed attempt",
-    "url": "https://www.rockpapershotgun.com/microsofts-sidewinder-strategic-commander-was-a-failed-attempt-to-reimagine-rts-controls-23-years-later-why-are-some-players-still-using-it",
-    "score": 5,
-    "metadata": {
-      "author": "Tomte",
-      "commentsCount": 2,
-      "hnUrl": "https://news.ycombinator.com/item?id=50543887"
-    },
-    "createdAt": "2026-11-18T09:18:11.000Z"
-  },
-  {
-    "id": "hackernews-50579297",
-    "source": "hackernews",
-    "title": "Vibecoding an inference chip",
-    "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
-    "score": 143,
-    "metadata": {
-      "author": "ankitvgupta",
-      "commentsCount": 61,
-      "hnUrl": "https://news.ycombinator.com/item?id=50579297"
-    },
-    "createdAt": "2026-11-20T18:15:16.000Z"
-  },
-  {
-    "id": "hackernews-50541568",
-    "source": "hackernews",
-    "title": "Show HN: Tinnitus frequency finder and audio notch tool",
-    "url": "https://trynotched.com/find",
-    "score": 170,
-    "metadata": {
-      "author": "brianrhea",
-      "commentsCount": 113,
-      "hnUrl": "https://news.ycombinator.com/item?id=50541568"
-    },
-    "createdAt": "2026-11-18T03:40:01.000Z"
-  },
-  {
-    "id": "hackernews-50585593",
-    "source": "hackernews",
-    "title": "Backblaze Notice at Collection and Privacy Policy",
-    "url": "https://www.backblaze.com/company/policy/privacy",
-    "score": 185,
-    "metadata": {
-      "author": "meysamazad",
-      "commentsCount": 56,
-      "hnUrl": "https://news.ycombinator.com/item?id=50585593"
-    },
-    "createdAt": "2026-11-21T03:23:16.000Z"
-  },
-  {
-    "id": "hackernews-50495392",
-    "source": "hackernews",
-    "title": "Why the Airbus A321XLR often gets stuck climbing for first few hours of flight",
-    "url": "https://simpleflying.com/airbus-a321xlr-often-stuck-climbing-1st-few-hours-flight/",
-    "score": 114,
-    "metadata": {
-      "author": "edward",
-      "commentsCount": 78,
-      "hnUrl": "https://news.ycombinator.com/item?id=50495392"
-    },
-    "createdAt": "2026-11-14T09:13:24.000Z"
-  },
-  {
-    "id": "hackernews-50581084",
-    "source": "hackernews",
-    "title": "The stochastic parrots have apparently proved the Riemann Hypothesis",
-    "url": "https://scottaaronson.blog/?p=10344",
-    "score": 282,
-    "metadata": {
-      "author": "stratos123",
-      "commentsCount": 249,
-      "hnUrl": "https://news.ycombinator.com/item?id=50581084"
-    },
-    "createdAt": "2026-11-20T20:03:07.000Z"
-  },
-  {
-    "id": "hackernews-50576012",
-    "source": "hackernews",
-    "title": "Slopstrap – Make your site look hastily vibecoded",
-    "url": "https://slopstrap.mikelacher.com/",
-    "score": 239,
-    "metadata": {
-      "author": "mlacher",
-      "commentsCount": 42,
-      "hnUrl": "https://news.ycombinator.com/item?id=50576012"
-    },
-    "createdAt": "2026-11-20T15:24:11.000Z"
-  },
-  {
-    "id": "hackernews-50583856",
-    "source": "hackernews",
-    "title": "Serious cyberattack thought backed by wealthy operators",
-    "url": "https://www.ruv.is/english/2026-11-20-serious-cyberattack-thought-backed-by-wealthy-operators-493411",
-    "score": 78,
+    "title": "First images of the impact of DART asteroid deflection experiment",
+    "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+    "score": 213,
     "metadata": {
       "author": "Bender",
-      "commentsCount": 41,
-      "hnUrl": "https://news.ycombinator.com/item?id=50583856"
+      "commentsCount": 67,
+      "hnUrl": "https://news.ycombinator.com/item?id=50657392"
     },
-    "createdAt": "2026-11-20T23:29:30.000Z"
+    "createdAt": "2026-11-26T17:24:37.000Z"
   },
   {
-    "id": "hackernews-50521550",
+    "id": "hackernews-50667371",
     "source": "hackernews",
-    "title": "I can’t believe it’s 1",
-    "url": "https://aperiodical.com/2026/11/i-cant-believe-its-1/",
-    "score": 66,
+    "title": "Rayshader 1.0: Exit the Matrix",
+    "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
+    "score": 129,
     "metadata": {
-      "author": "ColinWright",
-      "commentsCount": 65,
-      "hnUrl": "https://news.ycombinator.com/item?id=50521550"
+      "author": "tylermw",
+      "commentsCount": 17,
+      "hnUrl": "https://news.ycombinator.com/item?id=50667371"
     },
-    "createdAt": "2026-11-16T19:07:13.000Z"
+    "createdAt": "2026-11-27T14:30:20.000Z"
   },
   {
-    "id": "hackernews-50580536",
+    "id": "hackernews-50675195",
     "source": "hackernews",
-    "title": "Winedroid – run Android apps without Android (WASM demo)",
-    "url": "https://winedroid.soham.sh/demo/",
-    "score": 134,
+    "title": "FastLanes: Next-gen File Format [pdf]",
+    "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+    "score": 9,
     "metadata": {
-      "author": "sohzm",
-      "commentsCount": 42,
-      "hnUrl": "https://news.ycombinator.com/item?id=50580536"
+      "author": "todsacerdoti",
+      "commentsCount": 1,
+      "hnUrl": "https://news.ycombinator.com/item?id=50675195"
     },
-    "createdAt": "2026-11-20T19:30:16.000Z"
+    "createdAt": "2026-11-28T06:14:21.000Z"
+  },
+  {
+    "id": "hackernews-50642758",
+    "source": "hackernews",
+    "title": "The Quantum Omelette Problem",
+    "url": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/",
+    "score": 3,
+    "metadata": {
+      "author": "wawayanda",
+      "commentsCount": 0,
+      "hnUrl": "https://news.ycombinator.com/item?id=50642758"
+    },
+    "createdAt": "2026-11-25T14:35:55.000Z"
+  },
+  {
+    "id": "hackernews-50671275",
+    "source": "hackernews",
+    "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+    "url": "https://github.com/skeeto/prospero",
+    "score": 74,
+    "metadata": {
+      "author": "ingve",
+      "commentsCount": 24,
+      "hnUrl": "https://news.ycombinator.com/item?id=50671275"
+    },
+    "createdAt": "2026-11-27T20:23:14.000Z"
+  },
+  {
+    "id": "hackernews-50670855",
+    "source": "hackernews",
+    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+    "score": 384,
+    "metadata": {
+      "author": "DeepLogin",
+      "commentsCount": 235,
+      "hnUrl": "https://news.ycombinator.com/item?id=50670855"
+    },
+    "createdAt": "2026-11-27T19:42:25.000Z"
+  },
+  {
+    "id": "hackernews-50644213",
+    "source": "hackernews",
+    "title": "Cyberpunk Television Shows",
+    "url": "https://shellzine.net/cyberpunk-television/",
+    "score": 106,
+    "metadata": {
+      "author": "zdw",
+      "commentsCount": 92,
+      "hnUrl": "https://news.ycombinator.com/item?id=50644213"
+    },
+    "createdAt": "2026-11-25T16:32:28.000Z"
+  },
+  {
+    "id": "hackernews-50633531",
+    "source": "hackernews",
+    "title": "Show HN: Analysis of Hacker News predictions since 2008",
+    "url": "https://hnpredictions.com/",
+    "score": 93,
+    "metadata": {
+      "author": "mv4",
+      "commentsCount": 72,
+      "hnUrl": "https://news.ycombinator.com/item?id=50633531"
+    },
+    "createdAt": "2026-11-24T19:46:54.000Z"
+  },
+  {
+    "id": "hackernews-50654773",
+    "source": "hackernews",
+    "title": "How WinHelp Files Work",
+    "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
+    "score": 37,
+    "metadata": {
+      "author": "frostbyte7",
+      "commentsCount": 24,
+      "hnUrl": "https://news.ycombinator.com/item?id=50654773"
+    },
+    "createdAt": "2026-11-26T12:51:37.000Z"
+  },
+  {
+    "id": "hackernews-50669673",
+    "source": "hackernews",
+    "title": "Show HN: DragDropMath – Learn math by feel",
+    "url": "https://dragdropmath.com/",
+    "score": 138,
+    "metadata": {
+      "author": "ziofill",
+      "commentsCount": 39,
+      "hnUrl": "https://news.ycombinator.com/item?id=50669673"
+    },
+    "createdAt": "2026-11-27T17:56:28.000Z"
+  },
+  {
+    "id": "hackernews-50673688",
+    "source": "hackernews",
+    "title": "Atari Homebrew Awards Cancelled",
+    "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+    "score": 204,
+    "metadata": {
+      "author": "bpierre",
+      "commentsCount": 196,
+      "hnUrl": "https://news.ycombinator.com/item?id=50673688"
+    },
+    "createdAt": "2026-11-28T02:03:25.000Z"
+  },
+  {
+    "id": "hackernews-50667989",
+    "source": "hackernews",
+    "title": "False computer-checked proofs",
+    "url": "https://cr.yp.to/proofs/falseccp.html",
+    "score": 228,
+    "metadata": {
+      "author": "_tk_",
+      "commentsCount": 88,
+      "hnUrl": "https://news.ycombinator.com/item?id=50667989"
+    },
+    "createdAt": "2026-11-27T15:26:09.000Z"
+  },
+  {
+    "id": "hackernews-50671651",
+    "source": "hackernews",
+    "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+    "url": "https://sessiongraph.ai/",
+    "score": 56,
+    "metadata": {
+      "author": "arvindell",
+      "commentsCount": 25,
+      "hnUrl": "https://news.ycombinator.com/item?id=50671651"
+    },
+    "createdAt": "2026-11-27T21:07:34.000Z"
   }
 ]
