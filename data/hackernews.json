@@ -1,392 +1,392 @@
 [
   {
-    "id": "hackernews-50864336",
+    "id": "hackernews-50961743",
     "source": "hackernews",
-    "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-    "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-    "score": 279,
+    "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+    "url": "https://opendingo.com/research/2026-11-popular-websites",
+    "score": 94,
     "metadata": {
-      "author": "DeepLogin",
-      "commentsCount": 125,
-      "hnUrl": "https://news.ycombinator.com/item?id=50864336"
+      "author": "ravipatib",
+      "commentsCount": 30,
+      "hnUrl": "https://news.ycombinator.com/item?id=50961743"
     },
-    "createdAt": "2026-12-12T10:14:16.000Z"
+    "createdAt": "2026-12-19T05:17:10.000Z"
   },
   {
-    "id": "hackernews-50863065",
+    "id": "hackernews-50960304",
     "source": "hackernews",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "score": 479,
-    "metadata": {
-      "author": "LatentFox",
-      "commentsCount": 137,
-      "hnUrl": "https://news.ycombinator.com/item?id=50863065"
-    },
-    "createdAt": "2026-12-12T06:09:21.000Z"
-  },
-  {
-    "id": "hackernews-50866006",
-    "source": "hackernews",
-    "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-    "url": "https://github.com/dadanobel/ptolemy",
-    "score": 21,
-    "metadata": {
-      "author": "ranger_danger",
-      "commentsCount": 5,
-      "hnUrl": "https://news.ycombinator.com/item?id=50866006"
-    },
-    "createdAt": "2026-12-12T14:46:13.000Z"
-  },
-  {
-    "id": "hackernews-50857431",
-    "source": "hackernews",
-    "title": "GPT-6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "score": 1624,
-    "metadata": {
-      "author": "sfkgtbor",
-      "commentsCount": 901,
-      "hnUrl": "https://news.ycombinator.com/item?id=50857431"
-    },
-    "createdAt": "2026-12-11T18:57:48.000Z"
-  },
-  {
-    "id": "hackernews-50864434",
-    "source": "hackernews",
-    "title": "Show HN: Building a Peer to Peer \"Internet\"",
-    "url": "https://github.com/plainprince/pwb",
-    "score": 111,
-    "metadata": {
-      "author": "plainprince",
-      "commentsCount": 57,
-      "hnUrl": "https://news.ycombinator.com/item?id=50864434"
-    },
-    "createdAt": "2026-12-12T10:35:10.000Z"
-  },
-  {
-    "id": "hackernews-50866224",
-    "source": "hackernews",
-    "title": "Where We Live, and Where We Don't",
-    "url": "https://wherewelive.bogachev.fr/",
-    "score": 32,
-    "metadata": {
-      "author": "jonbaer",
-      "commentsCount": 10,
-      "hnUrl": "https://news.ycombinator.com/item?id=50866224"
-    },
-    "createdAt": "2026-12-12T15:10:30.000Z"
-  },
-  {
-    "id": "hackernews-50853798",
-    "source": "hackernews",
-    "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-    "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-    "score": 58,
-    "metadata": {
-      "author": "JKCalhoun",
-      "commentsCount": 7,
-      "hnUrl": "https://news.ycombinator.com/item?id=50853798"
-    },
-    "createdAt": "2026-12-11T14:46:17.000Z"
-  },
-  {
-    "id": "hackernews-50862859",
-    "source": "hackernews",
-    "title": "Notes on the TRACE Act",
-    "url": "https://neilmacintyre.com/posts/trace-act/",
-    "score": 244,
-    "metadata": {
-      "author": "neil_macintyre",
-      "commentsCount": 85,
-      "hnUrl": "https://news.ycombinator.com/item?id=50862859"
-    },
-    "createdAt": "2026-12-12T05:16:54.000Z"
-  },
-  {
-    "id": "hackernews-50861500",
-    "source": "hackernews",
-    "title": "How Diplomats See the World",
-    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-    "score": 453,
-    "metadata": {
-      "author": "jdjxicndkso",
-      "commentsCount": 111,
-      "hnUrl": "https://news.ycombinator.com/item?id=50861500"
-    },
-    "createdAt": "2026-12-12T01:09:04.000Z"
-  },
-  {
-    "id": "hackernews-50838363",
-    "source": "hackernews",
-    "title": "Show HN: I built a retro game console for my kids",
-    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-    "score": 337,
-    "metadata": {
-      "author": "simedw",
-      "commentsCount": 86,
-      "hnUrl": "https://news.ycombinator.com/item?id=50838363"
-    },
-    "createdAt": "2026-12-10T14:04:33.000Z"
-  },
-  {
-    "id": "hackernews-50860580",
-    "source": "hackernews",
-    "title": "Cosmopolitan v5.0",
-    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-    "score": 366,
-    "metadata": {
-      "author": "rowbin",
-      "commentsCount": 95,
-      "hnUrl": "https://news.ycombinator.com/item?id=50860580"
-    },
-    "createdAt": "2026-12-11T23:10:41.000Z"
-  },
-  {
-    "id": "hackernews-50829712",
-    "source": "hackernews",
-    "title": "Theorems That Scale",
-    "url": "https://theorem.dev/blog/theorems-that-scale/",
-    "score": 42,
-    "metadata": {
-      "author": "eatitraw",
-      "commentsCount": 13,
-      "hnUrl": "https://news.ycombinator.com/item?id=50829712"
-    },
-    "createdAt": "2026-12-09T22:08:26.000Z"
-  },
-  {
-    "id": "hackernews-50859662",
-    "source": "hackernews",
-    "title": "Detecting unreported random number generation in scientific papers",
-    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-    "score": 420,
-    "metadata": {
-      "author": "RachelF",
-      "commentsCount": 116,
-      "hnUrl": "https://news.ycombinator.com/item?id=50859662"
-    },
-    "createdAt": "2026-12-11T21:40:53.000Z"
-  },
-  {
-    "id": "hackernews-50859578",
-    "source": "hackernews",
-    "title": "Portable Markdown – A PDF Alternative",
-    "url": "https://portablemarkdown.com",
-    "score": 506,
-    "metadata": {
-      "author": "tilt",
-      "commentsCount": 232,
-      "hnUrl": "https://news.ycombinator.com/item?id=50859578"
-    },
-    "createdAt": "2026-12-11T21:32:56.000Z"
-  },
-  {
-    "id": "hackernews-50865651",
-    "source": "hackernews",
-    "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-    "url": "https://github.com/Azzurriii/egron",
-    "score": 28,
-    "metadata": {
-      "author": "azzurriii",
-      "commentsCount": 10,
-      "hnUrl": "https://news.ycombinator.com/item?id=50865651"
-    },
-    "createdAt": "2026-12-12T14:06:24.000Z"
-  },
-  {
-    "id": "hackernews-50838312",
-    "source": "hackernews",
-    "title": "The Swamp of Brilliant Ideas",
-    "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
-    "score": 50,
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "score": 444,
     "metadata": {
       "author": "surprisetalk",
-      "commentsCount": 11,
-      "hnUrl": "https://news.ycombinator.com/item?id=50838312"
+      "commentsCount": 423,
+      "hnUrl": "https://news.ycombinator.com/item?id=50960304"
     },
-    "createdAt": "2026-12-10T14:00:07.000Z"
+    "createdAt": "2026-12-19T01:45:19.000Z"
   },
   {
-    "id": "hackernews-50811287",
+    "id": "hackernews-50955002",
     "source": "hackernews",
-    "title": "A brief story about file formats and shipping containers",
-    "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
-    "score": 47,
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "score": 1051,
     "metadata": {
-      "author": "amacneil",
+      "author": "rendx",
+      "commentsCount": 303,
+      "hnUrl": "https://news.ycombinator.com/item?id=50955002"
+    },
+    "createdAt": "2026-12-18T18:06:01.000Z"
+  },
+  {
+    "id": "hackernews-50960211",
+    "source": "hackernews",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "score": 180,
+    "metadata": {
+      "author": "cwaffles",
+      "commentsCount": 93,
+      "hnUrl": "https://news.ycombinator.com/item?id=50960211"
+    },
+    "createdAt": "2026-12-19T01:31:44.000Z"
+  },
+  {
+    "id": "hackernews-50957517",
+    "source": "hackernews",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "score": 483,
+    "metadata": {
+      "author": "giancarlostoro",
+      "commentsCount": 150,
+      "hnUrl": "https://news.ycombinator.com/item?id=50957517"
+    },
+    "createdAt": "2026-12-18T21:24:54.000Z"
+  },
+  {
+    "id": "hackernews-50960937",
+    "source": "hackernews",
+    "title": "Ask HN: How can one help improve open models?",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "score": 170,
+    "metadata": {
+      "author": "qwertyforce",
+      "commentsCount": 48,
+      "hnUrl": "https://news.ycombinator.com/item?id=50960937"
+    },
+    "createdAt": "2026-12-19T03:07:18.000Z"
+  },
+  {
+    "id": "hackernews-50957204",
+    "source": "hackernews",
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "score": 243,
+    "metadata": {
+      "author": "MadrasThorn",
+      "commentsCount": 96,
+      "hnUrl": "https://news.ycombinator.com/item?id=50957204"
+    },
+    "createdAt": "2026-12-18T20:56:56.000Z"
+  },
+  {
+    "id": "hackernews-50957123",
+    "source": "hackernews",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "score": 318,
+    "metadata": {
+      "author": "aghuang",
+      "commentsCount": 196,
+      "hnUrl": "https://news.ycombinator.com/item?id=50957123"
+    },
+    "createdAt": "2026-12-18T20:50:26.000Z"
+  },
+  {
+    "id": "hackernews-50956530",
+    "source": "hackernews",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "score": 278,
+    "metadata": {
+      "author": "V3sr",
+      "commentsCount": 86,
+      "hnUrl": "https://news.ycombinator.com/item?id=50956530"
+    },
+    "createdAt": "2026-12-18T19:57:18.000Z"
+  },
+  {
+    "id": "hackernews-50914222",
+    "source": "hackernews",
+    "title": "1970s Houseplants",
+    "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+    "score": 59,
+    "metadata": {
+      "author": "techteach00",
+      "commentsCount": 18,
+      "hnUrl": "https://news.ycombinator.com/item?id=50914222"
+    },
+    "createdAt": "2026-12-16T02:56:19.000Z"
+  },
+  {
+    "id": "hackernews-50961089",
+    "source": "hackernews",
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "score": 37,
+    "metadata": {
+      "author": "kuahyeow",
       "commentsCount": 2,
-      "hnUrl": "https://news.ycombinator.com/item?id=50811287"
+      "hnUrl": "https://news.ycombinator.com/item?id=50961089"
     },
-    "createdAt": "2026-12-08T17:23:30.000Z"
+    "createdAt": "2026-12-19T03:32:27.000Z"
   },
   {
-    "id": "hackernews-50825488",
+    "id": "hackernews-50958822",
     "source": "hackernews",
-    "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-    "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-    "score": 191,
-    "metadata": {
-      "author": "louwrentius",
-      "commentsCount": 172,
-      "hnUrl": "https://news.ycombinator.com/item?id=50825488"
-    },
-    "createdAt": "2026-12-09T17:17:53.000Z"
-  },
-  {
-    "id": "hackernews-50857365",
-    "source": "hackernews",
-    "title": "Jank is being renamed to ClojureNative",
-    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "score": 430,
     "metadata": {
-      "author": "sourdecor",
-      "commentsCount": 79,
-      "hnUrl": "https://news.ycombinator.com/item?id=50857365"
+      "author": "modulovalue",
+      "commentsCount": 102,
+      "hnUrl": "https://news.ycombinator.com/item?id=50958822"
     },
-    "createdAt": "2026-12-11T18:53:40.000Z"
+    "createdAt": "2026-12-18T23:17:24.000Z"
   },
   {
-    "id": "hackernews-50829295",
+    "id": "hackernews-50956647",
     "source": "hackernews",
-    "title": "Topology and Homotopy Groups of Spheres",
-    "url": "https://tobilehman.com/math/homotopy/",
-    "score": 12,
+    "title": "Bongo Cat",
+    "url": "https://bongo.cat/",
+    "score": 254,
     "metadata": {
-      "author": "mathgenius",
-      "commentsCount": 3,
-      "hnUrl": "https://news.ycombinator.com/item?id=50829295"
+      "author": "colejohnson66",
+      "commentsCount": 41,
+      "hnUrl": "https://news.ycombinator.com/item?id=50956647"
     },
-    "createdAt": "2026-12-09T21:39:32.000Z"
+    "createdAt": "2026-12-18T20:06:49.000Z"
   },
   {
-    "id": "hackernews-50805363",
+    "id": "hackernews-50954980",
     "source": "hackernews",
-    "title": "Show HN: I built a Simulink alternative that runs in the browser",
-    "url": "https://modeloop.app/",
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "score": 278,
+    "metadata": {
+      "author": "rendx",
+      "commentsCount": 19,
+      "hnUrl": "https://news.ycombinator.com/item?id=50954980"
+    },
+    "createdAt": "2026-12-18T18:04:36.000Z"
+  },
+  {
+    "id": "hackernews-50915620",
+    "source": "hackernews",
+    "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+    "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+    "score": 61,
+    "metadata": {
+      "author": "_Microft",
+      "commentsCount": 13,
+      "hnUrl": "https://news.ycombinator.com/item?id=50915620"
+    },
+    "createdAt": "2026-12-16T06:12:51.000Z"
+  },
+  {
+    "id": "hackernews-50913514",
+    "source": "hackernews",
+    "title": "Paper Simulation for Robotics",
+    "url": "https://github.com/leanmcp/papersolver",
+    "score": 18,
+    "metadata": {
+      "author": "dheerajmp",
+      "commentsCount": 1,
+      "hnUrl": "https://news.ycombinator.com/item?id=50913514"
+    },
+    "createdAt": "2026-12-16T01:26:33.000Z"
+  },
+  {
+    "id": "hackernews-50924182",
+    "source": "hackernews",
+    "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+    "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+    "score": 14,
+    "metadata": {
+      "author": "NaOH",
+      "commentsCount": 7,
+      "hnUrl": "https://news.ycombinator.com/item?id=50924182"
+    },
+    "createdAt": "2026-12-16T18:57:19.000Z"
+  },
+  {
+    "id": "hackernews-50960603",
+    "source": "hackernews",
+    "title": "Pomona College, once a great academic institution, is now run by zombies",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+    "score": 30,
+    "metadata": {
+      "author": "barry-cotter",
+      "commentsCount": 0,
+      "hnUrl": "https://news.ycombinator.com/item?id=50960603"
+    },
+    "createdAt": "2026-12-19T02:24:14.000Z"
+  },
+  {
+    "id": "hackernews-50953208",
+    "source": "hackernews",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "score": 430,
+    "metadata": {
+      "author": "ilkkao",
+      "commentsCount": 196,
+      "hnUrl": "https://news.ycombinator.com/item?id=50953208"
+    },
+    "createdAt": "2026-12-18T16:04:39.000Z"
+  },
+  {
+    "id": "hackernews-50953345",
+    "source": "hackernews",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "score": 634,
+    "metadata": {
+      "author": "guybedo",
+      "commentsCount": 372,
+      "hnUrl": "https://news.ycombinator.com/item?id=50953345"
+    },
+    "createdAt": "2026-12-18T16:15:01.000Z"
+  },
+  {
+    "id": "hackernews-50958326",
+    "source": "hackernews",
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "url": "https://arxiv.org/abs/2612.28930",
+    "score": 80,
+    "metadata": {
+      "author": "Betelbuddy",
+      "commentsCount": 3,
+      "hnUrl": "https://news.ycombinator.com/item?id=50958326"
+    },
+    "createdAt": "2026-12-18T22:32:29.000Z"
+  },
+  {
+    "id": "hackernews-50952346",
+    "source": "hackernews",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "score": 202,
+    "metadata": {
+      "author": "xnx",
+      "commentsCount": 41,
+      "hnUrl": "https://news.ycombinator.com/item?id=50952346"
+    },
+    "createdAt": "2026-12-18T14:57:47.000Z"
+  },
+  {
+    "id": "hackernews-50962124",
+    "source": "hackernews",
+    "title": "Discord: Enabling Project Phoenix",
+    "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
     "score": 3,
     "metadata": {
-      "author": "lucamark",
+      "author": "aadishv",
       "commentsCount": 0,
-      "hnUrl": "https://news.ycombinator.com/item?id=50805363"
+      "hnUrl": "https://news.ycombinator.com/item?id=50962124"
     },
-    "createdAt": "2026-12-08T07:40:02.000Z"
+    "createdAt": "2026-12-19T06:16:28.000Z"
   },
   {
-    "id": "hackernews-50864368",
+    "id": "hackernews-50953587",
     "source": "hackernews",
-    "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-    "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-    "score": 47,
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "score": 664,
     "metadata": {
-      "author": "versionninja",
-      "commentsCount": 11,
-      "hnUrl": "https://news.ycombinator.com/item?id=50864368"
+      "author": "_hmj",
+      "commentsCount": 551,
+      "hnUrl": "https://news.ycombinator.com/item?id=50953587"
     },
-    "createdAt": "2026-12-12T10:20:18.000Z"
+    "createdAt": "2026-12-18T16:33:12.000Z"
   },
   {
-    "id": "hackernews-50864702",
+    "id": "hackernews-50951802",
     "source": "hackernews",
-    "title": "Majority of proposed data centres in Texas do not have customers",
-    "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-    "score": 84,
+    "title": "The Future of Libjpeg-Turbo",
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "score": 283,
     "metadata": {
-      "author": "thm",
-      "commentsCount": 42,
-      "hnUrl": "https://news.ycombinator.com/item?id=50864702"
+      "author": "Y-bar",
+      "commentsCount": 122,
+      "hnUrl": "https://news.ycombinator.com/item?id=50951802"
     },
-    "createdAt": "2026-12-12T11:27:47.000Z"
+    "createdAt": "2026-12-18T14:18:32.000Z"
   },
   {
-    "id": "hackernews-50854813",
+    "id": "hackernews-50910889",
     "source": "hackernews",
-    "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-    "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
-    "score": 16,
+    "title": "Computing an inverse modulo a power of two",
+    "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+    "score": 48,
     "metadata": {
-      "author": "zdw",
-      "commentsCount": 1,
-      "hnUrl": "https://news.ycombinator.com/item?id=50854813"
+      "author": "g0xA52A2A",
+      "commentsCount": 13,
+      "hnUrl": "https://news.ycombinator.com/item?id=50910889"
     },
-    "createdAt": "2026-12-11T15:56:12.000Z"
+    "createdAt": "2026-12-15T21:20:18.000Z"
   },
   {
-    "id": "hackernews-50860741",
+    "id": "hackernews-50921806",
     "source": "hackernews",
-    "title": "What's new in TensorFlow 2.22",
-    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-    "score": 163,
+    "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+    "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "score": 39,
     "metadata": {
-      "author": "bear_with_me",
-      "commentsCount": 44,
-      "hnUrl": "https://news.ycombinator.com/item?id=50860741"
+      "author": "eismcc",
+      "commentsCount": 6,
+      "hnUrl": "https://news.ycombinator.com/item?id=50921806"
     },
-    "createdAt": "2026-12-11T23:26:07.000Z"
+    "createdAt": "2026-12-16T16:23:24.000Z"
   },
   {
-    "id": "hackernews-50788801",
+    "id": "hackernews-50960160",
     "source": "hackernews",
-    "title": "My bike was stolen. I tracked it down and got it back",
-    "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-    "score": 279,
+    "title": "Muse Video 2",
+    "url": "https://dev.meta.ai/models/muse-video",
+    "score": 97,
     "metadata": {
-      "author": "duggan",
-      "commentsCount": 333,
-      "hnUrl": "https://news.ycombinator.com/item?id=50788801"
+      "author": "handfuloflight",
+      "commentsCount": 72,
+      "hnUrl": "https://news.ycombinator.com/item?id=50960160"
     },
-    "createdAt": "2026-12-06T22:56:38.000Z"
+    "createdAt": "2026-12-19T01:23:13.000Z"
   },
   {
-    "id": "hackernews-50852427",
+    "id": "hackernews-50957839",
     "source": "hackernews",
-    "title": "A Statement from Cryptography Researchers",
-    "url": "https://cryptography-letter.ai",
-    "score": 502,
+    "title": "Immich v4.0",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "score": 260,
     "metadata": {
-      "author": "johnwards",
-      "commentsCount": 153,
-      "hnUrl": "https://news.ycombinator.com/item?id=50852427"
+      "author": "crtasm",
+      "commentsCount": 103,
+      "hnUrl": "https://news.ycombinator.com/item?id=50957839"
     },
-    "createdAt": "2026-12-11T13:13:34.000Z"
+    "createdAt": "2026-12-18T21:51:46.000Z"
   },
   {
-    "id": "hackernews-50854831",
+    "id": "hackernews-50957790",
     "source": "hackernews",
-    "title": "Ask HN: Technical books for learning AI?",
-    "url": "https://news.ycombinator.com/item?id=50854831",
-    "score": 292,
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "score": 350,
     "metadata": {
-      "author": "Hack3r1729",
-      "commentsCount": 126,
-      "hnUrl": "https://news.ycombinator.com/item?id=50854831"
+      "author": "notfried",
+      "commentsCount": 340,
+      "hnUrl": "https://news.ycombinator.com/item?id=50957790"
     },
-    "createdAt": "2026-12-11T15:57:15.000Z"
-  },
-  {
-    "id": "hackernews-50865757",
-    "source": "hackernews",
-    "title": "What are your favorite niche books?",
-    "url": "https://news.ycombinator.com/item?id=50865757",
-    "score": 44,
-    "metadata": {
-      "author": "Rocka24",
-      "commentsCount": 52,
-      "hnUrl": "https://news.ycombinator.com/item?id=50865757"
-    },
-    "createdAt": "2026-12-12T14:19:14.000Z"
-  },
-  {
-    "id": "hackernews-50865159",
-    "source": "hackernews",
-    "title": "Which UK city leaves you with the most money after rent?",
-    "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-    "score": 51,
-    "metadata": {
-      "author": "ieie3366",
-      "commentsCount": 48,
-      "hnUrl": "https://news.ycombinator.com/item?id=50865159"
-    },
-    "createdAt": "2026-12-12T12:44:34.000Z"
+    "createdAt": "2026-12-18T21:47:17.000Z"
   }
 ]

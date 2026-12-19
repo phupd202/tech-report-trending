@@ -1,223 +1,210 @@
 [
   {
-    "id": "github-magnitudedev-magnitude",
-    "source": "github",
-    "title": "magnitudedev / magnitude",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "score": 18161,
-    "metadata": {
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "starsToday": 7587
-    },
-    "createdAt": "2026-12-12T16:39:37.348Z"
-  },
-  {
-    "id": "github-jesdga95-basalt",
-    "source": "github",
-    "title": "jesdga95 / basalt",
-    "url": "https://github.com/jesdga95/basalt",
-    "score": 6355,
-    "metadata": {
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "starsToday": 3232
-    },
-    "createdAt": "2026-12-12T16:39:37.349Z"
-  },
-  {
     "id": "github-BitterSecurity-Decepticon",
     "source": "github",
     "title": "BitterSecurity / Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "score": 11220,
+    "score": 20145,
     "metadata": {
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "starsToday": 3748
+      "starsToday": 8898
     },
-    "createdAt": "2026-12-12T16:39:37.349Z"
+    "createdAt": "2026-12-19T07:34:47.732Z"
   },
   {
-    "id": "github-langbot-app-LangBot",
+    "id": "github-twobirdsfly-Hentai-Park",
     "source": "github",
-    "title": "langbot-app / LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "score": 23712,
+    "title": "twobirdsfly / Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "score": 20053,
     "metadata": {
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "starsToday": 3346
-    },
-    "createdAt": "2026-12-12T16:39:37.350Z"
-  },
-  {
-    "id": "github-thesysdev-openui",
-    "source": "github",
-    "title": "thesysdev / openui",
-    "url": "https://github.com/thesysdev/openui",
-    "score": 23031,
-    "metadata": {
-      "description": "The Open Standard for Generative UI",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "starsToday": 5928
+      "starsToday": 12361
     },
-    "createdAt": "2026-12-12T16:39:37.350Z"
-  },
-  {
-    "id": "github-Niko1221-Strata",
-    "source": "github",
-    "title": "Niko1221 / Strata",
-    "url": "https://github.com/Niko1221/Strata",
-    "score": 61277,
-    "metadata": {
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "starsToday": 9831
-    },
-    "createdAt": "2026-12-12T16:39:37.350Z"
-  },
-  {
-    "id": "github-andrewyng-openworker",
-    "source": "github",
-    "title": "andrewyng / openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "score": 23310,
-    "metadata": {
-      "description": "",
-      "language": "Python",
-      "starsToday": 2919
-    },
-    "createdAt": "2026-12-12T16:39:37.351Z"
-  },
-  {
-    "id": "github-Infisical-infisical",
-    "source": "github",
-    "title": "Infisical / infisical",
-    "url": "https://github.com/Infisical/infisical",
-    "score": 33850,
-    "metadata": {
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "starsToday": 2684
-    },
-    "createdAt": "2026-12-12T16:39:37.351Z"
-  },
-  {
-    "id": "github-stablyai-orca",
-    "source": "github",
-    "title": "stablyai / orca",
-    "url": "https://github.com/stablyai/orca",
-    "score": 177327,
-    "metadata": {
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "starsToday": 19578
-    },
-    "createdAt": "2026-12-12T16:39:37.352Z"
+    "createdAt": "2026-12-19T07:34:47.733Z"
   },
   {
     "id": "github-mksglu-context-mode",
     "source": "github",
     "title": "mksglu / context-mode",
     "url": "https://github.com/mksglu/context-mode",
-    "score": 37596,
+    "score": 42625,
     "metadata": {
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "starsToday": 1630
+      "starsToday": 6346
     },
-    "createdAt": "2026-12-12T16:39:37.352Z"
+    "createdAt": "2026-12-19T07:34:47.734Z"
   },
   {
-    "id": "github-jundot-omlx",
+    "id": "github-openai-plugins",
     "source": "github",
-    "title": "jundot / omlx",
-    "url": "https://github.com/jundot/omlx",
-    "score": 25557,
+    "title": "openai / plugins",
+    "url": "https://github.com/openai/plugins",
+    "score": 12120,
     "metadata": {
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "starsToday": 3250
+    },
+    "createdAt": "2026-12-19T07:34:47.735Z"
+  },
+  {
+    "id": "github-langbot-app-LangBot",
+    "source": "github",
+    "title": "langbot-app / LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "score": 25911,
+    "metadata": {
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "starsToday": 1236
+      "starsToday": 3197
     },
-    "createdAt": "2026-12-12T16:39:37.352Z"
+    "createdAt": "2026-12-19T07:34:47.735Z"
   },
   {
-    "id": "github-VoltAgent-awesome-design-md",
+    "id": "github-Ray-lea-Argus",
     "source": "github",
-    "title": "VoltAgent / awesome-design-md",
-    "url": "https://github.com/VoltAgent/awesome-design-md",
-    "score": 139521,
+    "title": "Ray-lea / Argus",
+    "url": "https://github.com/Ray-lea/Argus",
+    "score": 26562,
     "metadata": {
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "starsToday": 6685
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsToday": 11510
     },
-    "createdAt": "2026-12-12T16:39:37.352Z"
+    "createdAt": "2026-12-19T07:34:47.735Z"
   },
   {
-    "id": "github-PurpleDoubleD-locally-uncensored",
+    "id": "github-zed-industries-gpui",
     "source": "github",
-    "title": "PurpleDoubleD / locally-uncensored",
-    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-    "score": 8131,
+    "title": "zed-industries / gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "score": 7831,
     "metadata": {
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "language": "TypeScript",
-      "starsToday": 3083
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "starsToday": 2593
     },
-    "createdAt": "2026-12-12T16:39:37.353Z"
+    "createdAt": "2026-12-19T07:34:47.736Z"
   },
   {
-    "id": "github-unslothai-unsloth",
+    "id": "github-shanraisshan-claude-code-best-practice",
     "source": "github",
-    "title": "unslothai / unsloth",
-    "url": "https://github.com/unslothai/unsloth",
-    "score": 83593,
+    "title": "shanraisshan / claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "score": 73787,
     "metadata": {
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "starsToday": 2539
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "starsToday": 3360
     },
-    "createdAt": "2026-12-12T16:39:37.353Z"
+    "createdAt": "2026-12-19T07:34:47.736Z"
   },
   {
-    "id": "github-bitcoin-bitcoin",
+    "id": "github-PathOfBuildingCommunity-PathOfBuilding-PoE2",
     "source": "github",
-    "title": "bitcoin / bitcoin",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "score": 92383,
+    "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "score": 2348,
     "metadata": {
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "starsToday": 1547
+      "description": "",
+      "language": "Lua",
+      "starsToday": 293
     },
-    "createdAt": "2026-12-12T16:39:37.354Z"
+    "createdAt": "2026-12-19T07:34:47.737Z"
+  },
+  {
+    "id": "github-magnitudedev-magnitude",
+    "source": "github",
+    "title": "magnitudedev / magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "score": 22493,
+    "metadata": {
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "starsToday": 4978
+    },
+    "createdAt": "2026-12-19T07:34:47.737Z"
   },
   {
     "id": "github-koala73-worldmonitor",
     "source": "github",
     "title": "koala73 / worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
-    "score": 93341,
+    "score": 95636,
     "metadata": {
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "starsToday": 1372
+      "starsToday": 2963
     },
-    "createdAt": "2026-12-12T16:39:37.354Z"
+    "createdAt": "2026-12-19T07:34:47.738Z"
   },
   {
-    "id": "github-ArnasDon-wacrm",
+    "id": "github-NousResearch-hermes-agent",
     "source": "github",
-    "title": "ArnasDon / wacrm",
-    "url": "https://github.com/ArnasDon/wacrm",
-    "score": 4482,
+    "title": "NousResearch / hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "score": 274350,
     "metadata": {
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "language": "TypeScript",
-      "starsToday": 1497
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "starsToday": 3924
     },
-    "createdAt": "2026-12-12T16:39:37.354Z"
+    "createdAt": "2026-12-19T07:34:47.738Z"
+  },
+  {
+    "id": "github-Leonxlnx-cinetic",
+    "source": "github",
+    "title": "Leonxlnx / cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "score": 4352,
+    "metadata": {
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "starsToday": 1599
+    },
+    "createdAt": "2026-12-19T07:34:47.738Z"
+  },
+  {
+    "id": "github-shiyu-coder-Kronos",
+    "source": "github",
+    "title": "shiyu-coder / Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "score": 50186,
+    "metadata": {
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "starsToday": 1406
+    },
+    "createdAt": "2026-12-19T07:34:47.739Z"
+  },
+  {
+    "id": "github-jesdga95-basalt",
+    "source": "github",
+    "title": "jesdga95 / basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "score": 8378,
+    "metadata": {
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "starsToday": 2300
+    },
+    "createdAt": "2026-12-19T07:34:47.739Z"
+  },
+  {
+    "id": "github-stablyai-orca",
+    "source": "github",
+    "title": "stablyai / orca",
+    "url": "https://github.com/stablyai/orca",
+    "score": 195118,
+    "metadata": {
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsToday": 19242
+    },
+    "createdAt": "2026-12-19T07:34:47.739Z"
   }
 ]
